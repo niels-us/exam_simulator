@@ -1,0 +1,502 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulacro 1 · CLF-C02 — CloudPrep AWS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#3730A3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2DFFF',
+        'light-on-primary-container': '#1F108E',
+        'light-secondary': '#5B5A86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAE8FB',
+        'light-on-secondary-container': '#2D2C55',
+        'light-tertiary': '#B45309',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3C7',
+        'light-on-tertiary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCFCFD',
+        'light-on-background': '#1B1B22',
+        'light-surface': '#FCFCFD',
+        'light-surface-dim': '#E4E1EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F5FA',
+        'light-surface-container': '#F0EFF6',
+        'light-surface-container-high': '#EAE8F2',
+        'light-surface-container-highest': '#E4E1EB',
+        'light-on-surface': '#1B1B22',
+        'light-surface-variant': '#E4E0F1',
+        'light-on-surface-variant': '#464553',
+        'light-outline': '#777584',
+        'light-outline-variant': '#D4D2E0',
+        'light-inverse-surface': '#303037',
+        'light-inverse-on-surface': '#F3EFF9',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#231691',
+        'dark-primary-container': '#3730A3',
+        'dark-on-primary-container': '#E2DFFF',
+        'dark-secondary': '#C4C1F5',
+        'dark-on-secondary': '#2D2C55',
+        'dark-secondary-container': '#43426D',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#683600',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13131A',
+        'dark-on-background': '#E4E1EB',
+        'dark-surface': '#13131A',
+        'dark-surface-dim': '#13131A',
+        'dark-surface-bright': '#393840',
+        'dark-surface-container-lowest': '#0E0D14',
+        'dark-surface-container-low': '#1B1B22',
+        'dark-surface-container': '#1F1F26',
+        'dark-surface-container-high': '#2A2931',
+        'dark-surface-container-highest': '#35343C',
+        'dark-on-surface': '#E4E1EB',
+        'dark-surface-variant': '#464553',
+        'dark-on-surface-variant': '#C8C4D5',
+        'dark-outline': '#918F9E',
+        'dark-outline-variant': '#464553',
+        'dark-inverse-surface': '#E4E1EB',
+        'dark-inverse-on-surface': '#303037',
+        'dark-inverse-primary': '#544FC0',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-2xs': '4px',
+        'gutter-xs': '8px',
+        'card-pad': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'code': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'code-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fira+Code:wght@500;600&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-dark-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-card-pad flex items-center justify-between gap-gutter-xs">
+      <div class="flex items-center gap-gutter-xs min-w-0">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Volver al panel de exámenes" class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-surface-container-low text-dark-on-surface-variant border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:text-dark-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </button>
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-lg text-dark-on-surface truncate" data-design-text-token="title-lg">Simulacro 1 · Fundamentos</h1>
+          <p class="font-code text-code-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="code-sm">CLF-C02 · 5 preguntas</p>
+        </div>
+      </div>
+      <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-label text-label-md shrink-0" data-design-text-token="label-md">Modo estudio</span>
+    </header>
+
+    <!-- Main Quiz Content -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Instructions Banner -->
+      <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md p-card-pad">
+        <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Selecciona la respuesta correcta en cada pregunta. Pulsa <strong class="font-semibold text-dark-on-surface">Ver respuesta</strong> para comprobar al instante o calcula tu puntuación al final.
+        </p>
+      </div>
+
+      <!-- Questions List -->
+      <form id="exam-form" class="flex flex-col gap-gutter-md">
+
+        <!-- Question 1 -->
+        <article data-question-id="q1" data-correct="D" data-type="single" class="question-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">PREGUNTA 01</span>
+            <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Opción única</span>
+          </header>
+          <h2 class="font-title text-title-md text-dark-on-surface text-pretty" data-design-text-token="title-md">
+            AWS permite a los usuarios gestionar sus recursos mediante una interfaz web. ¿Cuál es el nombre de esta interfaz?
+          </h2>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-2xs">
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q1" value="A" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">A.</strong> AWS CLI</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q1" value="B" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">B.</strong> AWS API</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q1" value="C" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">C.</strong> AWS SDK</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q1" value="D" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">D.</strong> AWS Management Console</span>
+            </label>
+          </div>
+          <footer class="pt-gutter-2xs flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <button type="button" class="answer-toggle inline-flex items-center gap-gutter-2xs px-card-pad py-gutter-2xs rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-md hover:bg-dark-surface-container-high" aria-expanded="false" aria-controls="ans-q1">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">Ver respuesta</span>
+              </button>
+              <span class="q-status font-label text-label-md" hidden></span>
+            </div>
+            <div id="ans-q1" hidden class="p-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface flex flex-col gap-gutter-2xs border border-success">
+              <p class="font-label text-label-md" data-design-text-token="label-md">Respuesta correcta: D</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">AWS Management Console es la interfaz web gráfica para administrar servicios y recursos de AWS desde el navegador.</p>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Question 2 -->
+        <article data-question-id="q2" data-correct="D" data-type="single" class="question-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">PREGUNTA 02</span>
+            <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Opción única</span>
+          </header>
+          <h2 class="font-title text-title-md text-dark-on-surface text-pretty" data-design-text-token="title-md">
+            ¿Cuál de las siguientes opciones es un ejemplo de escalado horizontal en AWS Cloud?
+          </h2>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-2xs">
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q2" value="A" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">A.</strong> Reemplazar una instancia EC2 por otra de mayor tamaño.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q2" value="B" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">B.</strong> Aumentar la CPU de una sola instancia EC2.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q2" value="C" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">C.</strong> Añadir más memoria RAM a una instancia EC2.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q2" value="D" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">D.</strong> Añadir más instancias EC2 del mismo tamaño ante un aumento de tráfico.</span>
+            </label>
+          </div>
+          <footer class="pt-gutter-2xs flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <button type="button" class="answer-toggle inline-flex items-center gap-gutter-2xs px-card-pad py-gutter-2xs rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-md hover:bg-dark-surface-container-high" aria-expanded="false" aria-controls="ans-q2">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">Ver respuesta</span>
+              </button>
+              <span class="q-status font-label text-label-md" hidden></span>
+            </div>
+            <div id="ans-q2" hidden class="p-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface flex flex-col gap-gutter-2xs border border-success">
+              <p class="font-label text-label-md" data-design-text-token="label-md">Respuesta correcta: D</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">El escalado horizontal (scaling out) añade más instancias en paralelo en lugar de ampliar una única máquina.</p>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Question 3 (Multi-select: Choose TWO) -->
+        <article data-question-id="q3" data-correct="B,E" data-type="multi" class="question-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">PREGUNTA 03</span>
+            <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-label text-label-md" data-design-text-token="label-md">Elige DOS</span>
+          </header>
+          <h2 class="font-title text-title-md text-dark-on-surface text-pretty" data-design-text-token="title-md">
+            ¿Qué opciones están relacionadas con el pilar de fiabilidad (Reliability) en AWS?
+          </h2>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-2xs">
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="checkbox" name="q3" value="A" class="mt-0.5 rounded-sm text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">A.</strong> Aplicar el principio de mínimo privilegio a todos los recursos.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="checkbox" name="q3" value="B" class="mt-0.5 rounded-sm text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">B.</strong> Aprovisionar nuevos recursos automáticamente para cubrir la demanda.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="checkbox" name="q3" value="C" class="mt-0.5 rounded-sm text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">C.</strong> Todos los servicios AWS se consideran globales.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="checkbox" name="q3" value="D" class="mt-0.5 rounded-sm text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">D.</strong> Ofrecer compensación automática por incidencias.</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="checkbox" name="q3" value="E" class="mt-0.5 rounded-sm text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">E.</strong> Capacidad de recuperarse rápidamente ante fallos.</span>
+            </label>
+          </div>
+          <footer class="pt-gutter-2xs flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <button type="button" class="answer-toggle inline-flex items-center gap-gutter-2xs px-card-pad py-gutter-2xs rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-md hover:bg-dark-surface-container-high" aria-expanded="false" aria-controls="ans-q3">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">Ver respuesta</span>
+              </button>
+              <span class="q-status font-label text-label-md" hidden></span>
+            </div>
+            <div id="ans-q3" hidden class="p-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface flex flex-col gap-gutter-2xs border border-success">
+              <p class="font-label text-label-md" data-design-text-token="label-md">Respuestas correctas: B, E</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">La fiabilidad se centra en la recuperación rápida ante fallos y el escalado automático para mantener la disponibilidad.</p>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Question 4 -->
+        <article data-question-id="q4" data-correct="B" data-type="single" class="question-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">PREGUNTA 04</span>
+            <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Opción única</span>
+          </header>
+          <h2 class="font-title text-title-md text-dark-on-surface text-pretty" data-design-text-token="title-md">
+            Has detectado que varias instancias Amazon EC2 críticas fueron terminadas. ¿Qué servicio permite identificar quién ejecutó esa acción?
+          </h2>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-2xs">
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q4" value="A" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">A.</strong> Amazon Inspector</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q4" value="B" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">B.</strong> AWS CloudTrail</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q4" value="C" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">C.</strong> AWS Trusted Advisor</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q4" value="D" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">D.</strong> EC2 Instance Usage Report</span>
+            </label>
+          </div>
+          <footer class="pt-gutter-2xs flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <button type="button" class="answer-toggle inline-flex items-center gap-gutter-2xs px-card-pad py-gutter-2xs rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-md hover:bg-dark-surface-container-high" aria-expanded="false" aria-controls="ans-q4">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">Ver respuesta</span>
+              </button>
+              <span class="q-status font-label text-label-md" hidden></span>
+            </div>
+            <div id="ans-q4" hidden class="p-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface flex flex-col gap-gutter-2xs border border-success">
+              <p class="font-label text-label-md" data-design-text-token="label-md">Respuesta correcta: B</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">AWS CloudTrail registra todas las llamadas a la API y acciones de usuarios en tu cuenta para auditoría y gobernanza.</p>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Question 5 -->
+        <article data-question-id="q5" data-correct="C" data-type="single" class="question-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-center justify-between gap-gutter-xs">
+            <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">PREGUNTA 05</span>
+            <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md" data-design-text-token="label-md">Opción única</span>
+          </header>
+          <h2 class="font-title text-title-md text-dark-on-surface text-pretty" data-design-text-token="title-md">
+            ¿Cuál es la opción de almacenamiento más económica para guardar vídeos de cumplimiento que solo se consultan ante auditorías legales?
+          </h2>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-2xs">
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q5" value="A" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">A.</strong> S3 Intelligent-Tiering</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q5" value="B" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">B.</strong> AWS Marketplace</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q5" value="C" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">C.</strong> Amazon S3 Glacier Deep Archive</span>
+            </label>
+            <label class="option-row flex items-start gap-gutter-xs p-gutter-xs rounded border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer transition-colors duration-state-change has-[:checked]:border-dark-primary has-[:checked]:bg-dark-primary-container">
+              <input type="radio" name="q5" value="D" class="mt-0.5 text-dark-primary focus:ring-dark-primary bg-dark-surface-container-high border-dark-outline">
+              <span class="font-body text-body-sm text-dark-on-surface" data-design-text-token="body-sm"><strong class="font-code text-code-sm mr-1">D.</strong> Amazon EBS</span>
+            </label>
+          </div>
+          <footer class="pt-gutter-2xs flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <button type="button" class="answer-toggle inline-flex items-center gap-gutter-2xs px-card-pad py-gutter-2xs rounded border border-dark-outline-variant bg-dark-surface-container-low text-dark-primary font-label text-label-md hover:bg-dark-surface-container-high" aria-expanded="false" aria-controls="ans-q5">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+                <span data-design-text-token="label-md">Ver respuesta</span>
+              </button>
+              <span class="q-status font-label text-label-md" hidden></span>
+            </div>
+            <div id="ans-q5" hidden class="p-gutter-xs rounded bg-dark-surface-container-high text-dark-on-surface flex flex-col gap-gutter-2xs border border-success">
+              <p class="font-label text-label-md" data-design-text-token="label-md">Respuesta correcta: C</p>
+              <p class="font-body text-body-sm" data-design-text-token="body-sm">S3 Glacier Deep Archive ofrece el menor coste de almacenamiento en AWS para retención a largo plazo y acceso poco frecuente.</p>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Submit & Score Summary -->
+        <section class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <div id="score-banner" hidden class="p-gutter-xs rounded bg-dark-primary-container text-dark-on-primary-container flex items-center justify-between gap-gutter-xs">
+            <div>
+              <p class="font-label text-label-md" data-design-text-token="label-md">Resultado del simulacro</p>
+              <p id="score-detail" class="font-headline text-title-lg tabular-nums" data-design-text-token="title-lg">0 / 5 correctas</p>
+            </div>
+            <span id="score-percent" class="font-display text-headline-lg tabular-nums" data-design-text-token="headline-lg">0%</span>
+          </div>
+
+          <button id="submit-exam" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90">
+            <span data-design-text-token="label-lg">Calcular puntuación</span>
+          </button>
+        </section>
+
+      </form>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Toggle per-question answer explanation
+      document.querySelectorAll('.answer-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('aria-controls');
+          const box = document.getElementById(id);
+          if (!box) return;
+          const expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          box.hidden = expanded;
+          const label = btn.querySelector('span[data-design-text-token]');
+          if (label) {
+            label.textContent = expanded ? 'Ver respuesta' : 'Ocultar respuesta';
+          }
+        });
+      });
+
+      // Score calculation
+      const submitBtn = document.getElementById('submit-exam');
+      const scoreBanner = document.getElementById('score-banner');
+      const scoreDetail = document.getElementById('score-detail');
+      const scorePercent = document.getElementById('score-percent');
+
+      if (submitBtn) {
+        submitBtn.addEventListener('click', () => {
+          const cards = document.querySelectorAll('.question-card');
+          let correctCount = 0;
+
+          cards.forEach((card) => {
+            const qId = card.getAttribute('data-question-id');
+            const expected = card.getAttribute('data-correct').split(',').sort().join(',');
+            const checked = Array.from(card.querySelectorAll(`input[name="${qId}"]:checked`))
+              .map((el) => el.value)
+              .sort()
+              .join(',');
+
+            const isRight = checked === expected;
+            if (isRight) correctCount++;
+
+            card.classList.remove('border-dark-outline-variant', 'border-success', 'border-dark-error');
+            card.classList.add(isRight ? 'border-success' : 'border-dark-error');
+
+            const status = card.querySelector('.q-status');
+            if (status) {
+              status.hidden = false;
+              status.textContent = isRight ? 'Correcta' : 'Incorrecta';
+              status.className = isRight
+                ? 'q-status font-label text-label-md text-success'
+                : 'q-status font-label text-label-md text-dark-error';
+            }
+
+            // Reveal explanation on incorrect answers
+            const ansBox = document.getElementById(`ans-${qId}`);
+            if (ansBox && !isRight) {
+              ansBox.hidden = false;
+            }
+          });
+
+          const total = cards.length;
+          const pct = Math.round((correctCount / total) * 100);
+          if (scoreBanner && scoreDetail && scorePercent) {
+            scoreBanner.hidden = false;
+            scoreDetail.textContent = `${correctCount} / ${total} correctas`;
+            scorePercent.textContent = `${pct}%`;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

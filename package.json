@@ -1,0 +1,14 @@
+{
+  "name": "cloudprep-aws",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simulacro interactivo de AWS Certified Cloud Practitioner (CLF-C01) en inglés, español e italiano para GitHub Pages.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./assets/css/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,3003 @@
+{
+  "CLF-C01": {
+    "simulacro_1": {
+      "titulo": {
+        "en": "Practice Exam 1 · AWS Certified Cloud Practitioner (CLF-C01)",
+        "es": "Simulacro 1 · AWS Certified Cloud Practitioner (CLF-C01)",
+        "it": "Simulacro 1 · AWS Certified Cloud Practitioner (CLF-C01)"
+      },
+      "descripcion": {
+        "en": "65 questions on cloud concepts, security and compliance, technology and billing and pricing.",
+        "es": "65 preguntas sobre conceptos cloud, seguridad y cumplimiento, tecnología y facturación y precios.",
+        "it": "65 domande su concetti cloud, sicurezza e conformità, tecnologia e fatturazione e prezzi."
+      },
+      "duracion_min": 90,
+      "aprobado_pct": 70,
+      "preguntas": [
+        {
+          "id": "q01",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Under the shared responsibility model, which of the following is the customer responsible for?",
+            "es": "Según el modelo de responsabilidad compartida, ¿de cuál de los siguientes aspectos es responsable el cliente?",
+            "it": "Secondo il modello di responsabilità condivisa, di quale dei seguenti aspetti è responsabile il cliente?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Ensuring that disk drives are wiped after use.",
+              "es": "Garantizar que las unidades de disco se borran tras su uso.",
+              "it": "Garantire che le unità disco vengano cancellate dopo l'uso."
+            },
+            "B": {
+              "en": "Ensuring that firmware is updated on hardware devices.",
+              "es": "Garantizar que el firmware de los dispositivos de hardware está actualizado.",
+              "it": "Garantire che il firmware dei dispositivi hardware sia aggiornato."
+            },
+            "C": {
+              "en": "Ensuring that data is encrypted at rest.",
+              "es": "Garantizar que los datos están cifrados en reposo.",
+              "it": "Garantire che i dati siano crittografati a riposo."
+            },
+            "D": {
+              "en": "Ensuring that network cables are category six or higher.",
+              "es": "Garantizar que los cables de red son de categoría seis o superior.",
+              "it": "Garantire che i cavi di rete siano di categoria sei o superiore."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS is responsible for the security of the cloud, including physical facilities, hardware, firmware and cabling. The customer is responsible for security in the cloud, which includes encrypting data at rest and in transit, patching guest operating systems and managing access with IAM.",
+            "es": "AWS es responsable de la seguridad de la nube, incluidas las instalaciones físicas, el hardware, el firmware y el cableado. El cliente es responsable de la seguridad en la nube, lo que incluye cifrar los datos en reposo y en tránsito, aplicar parches a los sistemas operativos invitados y gestionar el acceso con IAM.",
+            "it": "AWS è responsabile della sicurezza del cloud, incluse strutture fisiche, hardware, firmware e cablaggi. Il cliente è responsabile della sicurezza nel cloud, che comprende la crittografia dei dati a riposo e in transito, l'applicazione delle patch ai sistemi operativi guest e la gestione degli accessi con IAM."
+          },
+          "referencia_url": "https://www.whizlabs.com/blog/aws-security-shared-responsibility/"
+        },
+        {
+          "id": "q02",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "The use of what AWS feature or service allows companies to track and categorize spending on a detailed level?",
+            "es": "¿Qué característica o servicio de AWS permite a las empresas hacer un seguimiento y categorizar el gasto con un nivel de detalle?",
+            "it": "Quale funzionalità o servizio AWS consente alle aziende di monitorare e classificare la spesa a un livello dettagliato?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Cost allocation tags",
+              "es": "Etiquetas de asignación de costos",
+              "it": "Tag di allocazione dei costi"
+            },
+            "B": {
+              "en": "Consolidated billing",
+              "es": "Facturación consolidada",
+              "it": "Fatturazione consolidata"
+            },
+            "C": {
+              "en": "AWS Budgets",
+              "es": "AWS Budgets",
+              "it": "AWS Budgets"
+            },
+            "D": {
+              "en": "AWS Marketplace",
+              "es": "AWS Marketplace",
+              "it": "AWS Marketplace"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Cost allocation tags are key-value pairs that you attach to AWS resources. They let you organize resources and track and categorize spending in detail in the Billing and Cost Management console and in Cost Explorer.",
+            "es": "Las etiquetas de asignación de costos son pares clave-valor que se adjuntan a los recursos de AWS. Permiten organizar los recursos y hacer un seguimiento y categorización detallados del gasto en la consola de Facturación y Gestión de Costos y en Cost Explorer.",
+            "it": "I tag di allocazione dei costi sono coppie chiave-valore associate alle risorse AWS. Consentono di organizzare le risorse e monitorare e classificare la spesa in dettaglio nella console Fatturazione e gestione dei costi e in Cost Explorer."
+          }
+        },
+        {
+          "id": "q03",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which service stores objects, provides real-time access to those objects, and offers versioning and lifecycle capabilities?",
+            "es": "¿Qué servicio almacena objetos, proporciona acceso en tiempo real a esos objetos y ofrece capacidades de versionado y ciclo de vida?",
+            "it": "Quale servizio archivia oggetti, fornisce accesso in tempo reale a tali oggetti e offre funzionalità di versioning e ciclo di vita?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Glacier",
+              "es": "Amazon Glacier",
+              "it": "Amazon Glacier"
+            },
+            "B": {
+              "en": "AWS Storage Gateway",
+              "es": "AWS Storage Gateway",
+              "it": "AWS Storage Gateway"
+            },
+            "C": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            },
+            "D": {
+              "en": "Amazon EBS",
+              "es": "Amazon EBS",
+              "it": "Amazon EBS"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 is object storage that offers real-time access, versioning and lifecycle policies. Glacier is archival storage, Storage Gateway is a hybrid gateway and EBS provides block storage volumes.",
+            "es": "Amazon S3 es almacenamiento de objetos que ofrece acceso en tiempo real, versionado y políticas de ciclo de vida. Glacier es almacenamiento de archivo, Storage Gateway es una pasarela híbrida y EBS proporciona volúmenes de almacenamiento en bloque.",
+            "it": "Amazon S3 è un archivio di oggetti che offre accesso in tempo reale, versioning e policy del ciclo di vita. Glacier è archiviazione a lungo termine, Storage Gateway è un gateway ibrido ed EBS fornisce volumi di archiviazione a blocchi."
+          },
+          "referencia_url": "https://aws.amazon.com/s3/faqs/"
+        },
+        {
+          "id": "q04",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "What AWS team assists customers with accelerating cloud adoption through paid engagements in any of several specialty practice areas?",
+            "es": "¿Qué equipo de AWS ayuda a los clientes a acelerar la adopción de la nube mediante contrataciones de pago en cualquiera de varias áreas de práctica especializadas?",
+            "it": "Quale team AWS aiuta i clienti ad accelerare l'adozione del cloud tramite incarichi a pagamento in una delle diverse aree di pratica specializzate?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS Enterprise Support",
+              "es": "AWS Enterprise Support",
+              "it": "AWS Enterprise Support"
+            },
+            "B": {
+              "en": "AWS Solutions Architects",
+              "es": "AWS Solutions Architects",
+              "it": "AWS Solutions Architects"
+            },
+            "C": {
+              "en": "AWS Professional Services",
+              "es": "AWS Professional Services",
+              "it": "AWS Professional Services"
+            },
+            "D": {
+              "en": "AWS Account Managers",
+              "es": "AWS Account Managers",
+              "it": "AWS Account Managers"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS Professional Services is a global team of experts that helps customers accelerate cloud adoption through paid engagements in areas such as migration, data and analytics, or security.",
+            "es": "AWS Professional Services es un equipo global de expertos que ayuda a los clientes a acelerar la adopción de la nube mediante contrataciones de pago en áreas como migración, datos y analítica o seguridad.",
+            "it": "AWS Professional Services è un team globale di esperti che aiuta i clienti ad accelerare l'adozione del cloud tramite incarichi a pagamento in aree come migrazione, dati e analytics o sicurezza."
+          },
+          "referencia_url": "https://aws.amazon.com/professional-services/"
+        },
+        {
+          "id": "q05",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "A customer would like to design and build a new workload on AWS Cloud but does not have the AWS-related software technical expertise in-house. Which of the following AWS programs can a customer take advantage of to achieve that outcome?",
+            "es": "Un cliente quiere diseñar y construir una nueva carga de trabajo en AWS Cloud, pero no dispone internamente de experiencia técnica en software relacionada con AWS. ¿De cuál de los siguientes programas de AWS puede aprovecharse el cliente para lograrlo?",
+            "it": "Un cliente desidera progettare e realizzare un nuovo carico di lavoro su AWS Cloud ma non dispone internamente di competenze tecniche software relative ad AWS. A quale dei seguenti programmi AWS può ricorrere il cliente per ottenere questo risultato?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS Partner Network Technology Partners",
+              "es": "AWS Partner Network Technology Partners",
+              "it": "AWS Partner Network Technology Partners"
+            },
+            "B": {
+              "en": "AWS Marketplace",
+              "es": "AWS Marketplace",
+              "it": "AWS Marketplace"
+            },
+            "C": {
+              "en": "AWS Partner Network Consulting Partners",
+              "es": "AWS Partner Network Consulting Partners",
+              "it": "AWS Partner Network Consulting Partners"
+            },
+            "D": {
+              "en": "AWS Service Catalog",
+              "es": "AWS Service Catalog",
+              "it": "AWS Service Catalog"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS Partner Network (APN) Consulting Partners are professional services firms that help customers design, architect, build, migrate and manage workloads on AWS. Technology Partners provide software solutions rather than consulting services.",
+            "es": "Los AWS Partner Network (APN) Consulting Partners son empresas de servicios profesionales que ayudan a los clientes a diseñar, arquitecturar, construir, migrar y gestionar cargas de trabajo en AWS. Los Technology Partners ofrecen soluciones de software, no servicios de consultoría.",
+            "it": "I Consulting Partner di AWS Partner Network (APN) sono società di servizi professionali che aiutano i clienti a progettare, architettare, realizzare, migrare e gestire carichi di lavoro su AWS. I Technology Partner offrono soluzioni software, non servizi di consulenza."
+          }
+        },
+        {
+          "id": "q06",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Distributing workloads across multiple Availability Zones supports which cloud architecture design principle?",
+            "es": "Distribuir cargas de trabajo entre varias zonas de disponibilidad respalda ¿qué principio de diseño de arquitectura cloud?",
+            "it": "Distribuire i carichi di lavoro su più zone di disponibilità supporta quale principio di progettazione dell'architettura cloud?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Implement automation.",
+              "es": "Implementar automatización.",
+              "it": "Implementare l'automazione."
+            },
+            "B": {
+              "en": "Design for agility.",
+              "es": "Diseñar para la agilidad.",
+              "it": "Progettare per l'agilità."
+            },
+            "C": {
+              "en": "Design for failure.",
+              "es": "Diseñar para el fallo.",
+              "it": "Progettare per il guasto."
+            },
+            "D": {
+              "en": "Implement elasticity.",
+              "es": "Implementar elasticidad.",
+              "it": "Implementare l'elasticità."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Designing for failure means assuming that any component can fail and architecting the workload to remain available. Distributing resources across multiple Availability Zones ensures that the failure of one zone does not take down the application.",
+            "es": "Diseñar para el fallo implica asumir que cualquier componente puede fallar y arquitecturar la carga de trabajo para que siga disponible. Distribuir recursos entre varias zonas de disponibilidad garantiza que el fallo de una zona no deje caída la aplicación.",
+            "it": "Progettare per il guasto significa presupporre che qualsiasi componente possa guastarsi e architettare il carico di lavoro per rimanere disponibile. Distribuire le risorse su più zone di disponibilità garantisce che il guasto di una zona non renda indisponibile l'applicazione."
+          }
+        },
+        {
+          "id": "q07",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which AWS services can host a Microsoft SQL Server database? (Choose two.)",
+            "es": "¿Qué servicios de AWS pueden alojar una base de datos Microsoft SQL Server? (Elige dos).",
+            "it": "Quali servizi AWS possono ospitare un database Microsoft SQL Server? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon EC2",
+              "es": "Amazon EC2",
+              "it": "Amazon EC2"
+            },
+            "B": {
+              "en": "Amazon Relational Database Service (Amazon RDS)",
+              "es": "Amazon Relational Database Service (Amazon RDS)",
+              "it": "Amazon Relational Database Service (Amazon RDS)"
+            },
+            "C": {
+              "en": "Amazon Aurora",
+              "es": "Amazon Aurora",
+              "it": "Amazon Aurora"
+            },
+            "D": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "E": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            }
+          },
+          "respuesta_correcta": [
+            "A",
+            "B"
+          ],
+          "explicacion": {
+            "en": "You can run Microsoft SQL Server on Amazon EC2, where you manage the operating system and the database, or use Amazon RDS for SQL Server, which provides a managed database service. Aurora, Redshift and S3 do not host SQL Server databases.",
+            "es": "Puedes ejecutar Microsoft SQL Server en Amazon EC2, donde gestionas el sistema operativo y la base de datos, o usar Amazon RDS for SQL Server, que ofrece un servicio de base de datos gestionado. Aurora, Redshift y S3 no alojan bases de datos SQL Server.",
+            "it": "Puoi eseguire Microsoft SQL Server su Amazon EC2, dove gestisci il sistema operativo e il database, oppure usare Amazon RDS for SQL Server, che offre un servizio di database gestito. Aurora, Redshift e S3 non ospitano database SQL Server."
+          },
+          "referencia_url": "https://aws.amazon.com/sql/"
+        },
+        {
+          "id": "q08",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which of the following inspects AWS environments to find opportunities that can save money for users and also improve system performance?",
+            "es": "¿Cuál de los siguientes elementos inspecciona los entornos de AWS para encontrar oportunidades que permitan ahorrar dinero a los usuarios y también mejorar el rendimiento del sistema?",
+            "it": "Quale dei seguenti elementi ispeziona gli ambienti AWS per individuare opportunità che consentono di risparmiare denaro e migliorare le prestazioni del sistema?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS Cost Explorer",
+              "es": "AWS Cost Explorer",
+              "it": "AWS Cost Explorer"
+            },
+            "B": {
+              "en": "AWS Trusted Advisor",
+              "es": "AWS Trusted Advisor",
+              "it": "AWS Trusted Advisor"
+            },
+            "C": {
+              "en": "Consolidated billing",
+              "es": "Facturación consolidada",
+              "it": "Fatturazione consolidata"
+            },
+            "D": {
+              "en": "Detailed billing",
+              "es": "Facturación detallada",
+              "it": "Fatturazione dettagliata"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "AWS Trusted Advisor inspects your AWS environment and makes recommendations in categories such as cost optimization, performance, security, fault tolerance and service quotas, helping you save money and improve performance.",
+            "es": "AWS Trusted Advisor inspecciona tu entorno de AWS y realiza recomendaciones en categorías como optimización de costos, rendimiento, seguridad, tolerancia a fallos y cuotas de servicio, lo que ayuda a ahorrar dinero y mejorar el rendimiento.",
+            "it": "AWS Trusted Advisor ispeziona il tuo ambiente AWS e fornisce raccomandazioni in categorie come ottimizzazione dei costi, prestazioni, sicurezza, tolleranza ai guasti e quote di servizio, aiutando a risparmiare e a migliorare le prestazioni."
+          },
+          "referencia_url": "https://aws.amazon.com/premiumsupport/technology/trusted-advisor/"
+        },
+        {
+          "id": "q09",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which of the following Amazon EC2 pricing models allow customers to use existing server-bound software licenses?",
+            "es": "¿Cuál de los siguientes modelos de precios de Amazon EC2 permite a los clientes usar licencias de software existentes vinculadas al servidor?",
+            "it": "Quale dei seguenti modelli di prezzo di Amazon EC2 consente ai clienti di utilizzare licenze software esistenti legate al server?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Spot Instances",
+              "es": "Spot Instances",
+              "it": "Spot Instances"
+            },
+            "B": {
+              "en": "Reserved Instances",
+              "es": "Reserved Instances",
+              "it": "Reserved Instances"
+            },
+            "C": {
+              "en": "Dedicated Hosts",
+              "es": "Dedicated Hosts",
+              "it": "Dedicated Hosts"
+            },
+            "D": {
+              "en": "On-Demand Instances",
+              "es": "On-Demand Instances",
+              "it": "On-Demand Instances"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Dedicated Hosts provide a physical server fully dedicated to your use, which lets you use existing server-bound software licenses such as Windows Server or SQL Server licenses. Spot, Reserved and On-Demand instances run on shared or non-dedicated hardware.",
+            "es": "Los Dedicated Hosts proporcionan un servidor físico totalmente dedicado a tu uso, lo que permite usar licencias de software existentes vinculadas al servidor, como licencias de Windows Server o SQL Server. Las instancias Spot, Reserved y On-Demand se ejecutan en hardware compartido o no dedicado.",
+            "it": "I Dedicated Host forniscono un server fisico completamente dedicato al tuo utilizzo, consentendo di usare licenze software esistenti legate al server, come licenze Windows Server o SQL Server. Le istanze Spot, Reserved e On-Demand vengono eseguite su hardware condiviso o non dedicato."
+          },
+          "referencia_url": "https://aws.amazon.com/ec2/pricing/"
+        },
+        {
+          "id": "q10",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which AWS characteristics make AWS cost effective for a workload with dynamic user demand? (Choose two.)",
+            "es": "¿Qué características de AWS hacen que AWS sea rentable para una carga de trabajo con demanda de usuarios dinámica? (Elige dos).",
+            "it": "Quali caratteristiche di AWS rendono AWS conveniente per un carico di lavoro con domanda degli utenti dinamica? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "High availability",
+              "es": "Alta disponibilidad",
+              "it": "Alta disponibilità"
+            },
+            "B": {
+              "en": "Shared security model",
+              "es": "Modelo de seguridad compartida",
+              "it": "Modello di sicurezza condivisa"
+            },
+            "C": {
+              "en": "Elasticity",
+              "es": "Elasticidad",
+              "it": "Elasticità"
+            },
+            "D": {
+              "en": "Pay-as-you-go pricing",
+              "es": "Precios de pago por uso",
+              "it": "Prezzi pay-as-you-go"
+            },
+            "E": {
+              "en": "Reliability",
+              "es": "Fiabilidad",
+              "it": "Affidabilità"
+            }
+          },
+          "respuesta_correcta": [
+            "C",
+            "D"
+          ],
+          "explicacion": {
+            "en": "Elasticity lets you scale capacity up and down as demand changes, and pay-as-you-go pricing means you pay only for the resources you actually use. Together they make AWS cost effective for workloads with variable demand.",
+            "es": "La elasticidad permite escalar la capacidad hacia arriba y hacia abajo según cambia la demanda, y los precios de pago por uso implican pagar solo por los recursos que realmente se utilizan. Juntas hacen que AWS sea rentable para cargas de trabajo con demanda variable.",
+            "it": "L'elasticità consente di aumentare e ridurre la capacità in base alla domanda, mentre i prezzi pay-as-you-go implicano il pagamento solo delle risorse effettivamente utilizzate. Insieme rendono AWS conveniente per carichi di lavoro con domanda variabile."
+          }
+        },
+        {
+          "id": "q11",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which service enables risk auditing by continuously monitoring and logging account activity, including user actions in the AWS Management Console and AWS SDKs?",
+            "es": "¿Qué servicio permite auditar riesgos mediante el monitoreo y el registro continuos de la actividad de la cuenta, incluidas las acciones de los usuarios en la consola de administración de AWS y en los SDK de AWS?",
+            "it": "Quale servizio consente l'audit dei rischi monitorando e registrando continuamente l'attività dell'account, incluse le azioni degli utenti nella console di gestione AWS e negli SDK AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon CloudWatch",
+              "es": "Amazon CloudWatch",
+              "it": "Amazon CloudWatch"
+            },
+            "B": {
+              "en": "AWS CloudTrail",
+              "es": "AWS CloudTrail",
+              "it": "AWS CloudTrail"
+            },
+            "C": {
+              "en": "AWS Config",
+              "es": "AWS Config",
+              "it": "AWS Config"
+            },
+            "D": {
+              "en": "AWS Health",
+              "es": "AWS Health",
+              "it": "AWS Health"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "AWS CloudTrail records API calls and account activity across the AWS Management Console, SDKs, CLI and services, providing the event history needed for risk auditing and compliance. CloudWatch is for metrics and logs, Config tracks resource configuration and AWS Health reports service events.",
+            "es": "AWS CloudTrail registra las llamadas a la API y la actividad de la cuenta en la consola de administración de AWS, los SDK, la CLI y los servicios, y proporciona el historial de eventos necesario para auditar riesgos y cumplir normativas. CloudWatch se ocupa de métricas y registros, Config rastrea la configuración de recursos y AWS Health informa sobre eventos de servicio.",
+            "it": "AWS CloudTrail registra le chiamate API e l'attività dell'account nella console di gestione AWS, negli SDK, nella CLI e nei servizi, fornendo la cronologia degli eventi necessaria per l'audit dei rischi e la conformità. CloudWatch gestisce metriche e log, Config traccia la configurazione delle risorse e AWS Health segnala gli eventi dei servizi."
+          }
+        },
+        {
+          "id": "q12",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following are characteristics of Amazon S3? (Choose two.)",
+            "es": "¿Cuáles de las siguientes son características de Amazon S3? (Elige dos).",
+            "it": "Quali delle seguenti sono caratteristiche di Amazon S3? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "A global file system",
+              "es": "Un sistema de archivos global",
+              "it": "Un file system globale"
+            },
+            "B": {
+              "en": "An object store",
+              "es": "Un almacén de objetos",
+              "it": "Un archivio di oggetti"
+            },
+            "C": {
+              "en": "A local file store",
+              "es": "Un almacén de archivos local",
+              "it": "Un archivio di file locale"
+            },
+            "D": {
+              "en": "A network file system",
+              "es": "Un sistema de archivos en red",
+              "it": "Un file system di rete"
+            },
+            "E": {
+              "en": "A durable storage system",
+              "es": "Un sistema de almacenamiento duradero",
+              "it": "Un sistema di archiviazione durevole"
+            }
+          },
+          "respuesta_correcta": [
+            "B",
+            "E"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 is a highly durable object storage service designed for virtually unlimited scalability. It is not a file system and does not provide local or network file storage; Amazon EFS and FSx provide file systems.",
+            "es": "Amazon S3 es un servicio de almacenamiento de objetos altamente duradero diseñado para una escalabilidad prácticamente ilimitada. No es un sistema de archivos y no proporciona almacenamiento de archivos local o en red; Amazon EFS y FSx proporcionan sistemas de archivos.",
+            "it": "Amazon S3 è un servizio di archiviazione di oggetti altamente durevole progettato per una scalabilità praticamente illimitata. Non è un file system e non fornisce archiviazione di file locale o di rete; Amazon EFS e FSx forniscono file system."
+          }
+        },
+        {
+          "id": "q13",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which services can be used across hybrid AWS Cloud architectures? (Choose two.)",
+            "es": "¿Qué servicios se pueden usar en arquitecturas híbridas de AWS Cloud? (Elige dos).",
+            "it": "Quali servizi possono essere utilizzati in architetture ibride di AWS Cloud? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Route 53",
+              "es": "Amazon Route 53",
+              "it": "Amazon Route 53"
+            },
+            "B": {
+              "en": "Virtual Private Gateway",
+              "es": "Virtual Private Gateway",
+              "it": "Virtual Private Gateway"
+            },
+            "C": {
+              "en": "Classic Load Balancer",
+              "es": "Classic Load Balancer",
+              "it": "Classic Load Balancer"
+            },
+            "D": {
+              "en": "Auto Scaling",
+              "es": "Auto Scaling",
+              "it": "Auto Scaling"
+            },
+            "E": {
+              "en": "Amazon CloudWatch default metrics",
+              "es": "Métricas predeterminadas de Amazon CloudWatch",
+              "it": "Metriche predefinite di Amazon CloudWatch"
+            }
+          },
+          "respuesta_correcta": [
+            "A",
+            "B"
+          ],
+          "explicacion": {
+            "en": "Amazon Route 53 can route DNS traffic between on-premises and AWS environments, and a Virtual Private Gateway connects a VPC to a remote network such as a corporate data center. Load balancers, Auto Scaling and CloudWatch metrics are used within AWS.",
+            "es": "Amazon Route 53 puede enrutar el tráfico DNS entre entornos locales y de AWS, y un Virtual Private Gateway conecta una VPC a una red remota, como un centro de datos corporativo. Los balanceadores de carga, Auto Scaling y las métricas de CloudWatch se usan dentro de AWS.",
+            "it": "Amazon Route 53 può instradare il traffico DNS tra ambienti on-premise e AWS, mentre un Virtual Private Gateway collega una VPC a una rete remota come un data center aziendale. Bilanciatori di carico, Auto Scaling e metriche CloudWatch vengono utilizzati all'interno di AWS."
+          },
+          "referencia_url": "https://www.stratoscale.com/blog/cloud/building-hybrid-cloud-environment-using-amazon-cloud/"
+        },
+        {
+          "id": "q14",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "What costs are included when comparing AWS Total Cost of Ownership (TCO) with on-premises TCO?",
+            "es": "¿Qué costos se incluyen al comparar el Total Cost of Ownership (TCO) de AWS con el TCO local?",
+            "it": "Quali costi sono inclusi quando si confronta il Total Cost of Ownership (TCO) di AWS con il TCO on-premise?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Project management",
+              "es": "Gestión de proyectos",
+              "it": "Gestione dei progetti"
+            },
+            "B": {
+              "en": "Antivirus software licensing",
+              "es": "Licencias de software antivirus",
+              "it": "Licenze software antivirus"
+            },
+            "C": {
+              "en": "Data center security",
+              "es": "Seguridad del centro de datos",
+              "it": "Sicurezza del data center"
+            },
+            "D": {
+              "en": "Software development",
+              "es": "Desarrollo de software",
+              "it": "Sviluppo software"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "A TCO analysis compares the full cost of running infrastructure, including data center security, power, cooling, hardware, facilities and IT labour, with the cost of running the same workload on AWS. Software development and project management are not infrastructure costs in this comparison.",
+            "es": "Un análisis de TCO compara el costo total de operar infraestructura, incluidos seguridad del centro de datos, energía, refrigeración, hardware, instalaciones y personal de TI, con el costo de ejecutar la misma carga de trabajo en AWS. El desarrollo de software y la gestión de proyectos no son costos de infraestructura en esta comparación.",
+            "it": "Un'analisi TCO confronta il costo completo della gestione dell'infrastruttura, inclusi sicurezza del data center, energia, raffreddamento, hardware, strutture e personale IT, con il costo di eseguire lo stesso carico di lavoro su AWS. Sviluppo software e gestione dei progetti non sono costi infrastrutturali in questo confronto."
+          }
+        },
+        {
+          "id": "q15",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "A company is considering using AWS for a self-hosted database that requires a nightly shutdown for maintenance and cost-saving purposes. Which service should the company use?",
+            "es": "Una empresa está considerando usar AWS para una base de datos autogestionada que requiere un apagado nocturno por motivos de mantenimiento y ahorro de costos. ¿Qué servicio debería usar la empresa?",
+            "it": "Un'azienda sta valutando l'uso di AWS per un database self-hosted che richiede uno spegnimento notturno per manutenzione e risparmio sui costi. Quale servizio dovrebbe usare l'azienda?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "B": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            },
+            "C": {
+              "en": "Amazon Elastic Compute Cloud (Amazon EC2) with Amazon EC2 instance store",
+              "es": "Amazon Elastic Compute Cloud (Amazon EC2) con almacenamiento de instancias de Amazon EC2",
+              "it": "Amazon Elastic Compute Cloud (Amazon EC2) con archivio istanze di Amazon EC2"
+            },
+            "D": {
+              "en": "Amazon EC2 with Amazon Elastic Block Store (Amazon EBS)",
+              "es": "Amazon EC2 con Amazon Elastic Block Store (Amazon EBS)",
+              "it": "Amazon EC2 con Amazon Elastic Block Store (Amazon EBS)"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "A self-hosted database on Amazon EC2 needs persistent storage so that data survives the nightly stop and start. Amazon EBS provides durable block storage, while EC2 instance store is ephemeral and loses data when the instance is stopped.",
+            "es": "Una base de datos autogestionada en Amazon EC2 necesita almacenamiento persistente para que los datos sobrevivan al apagado y arranque nocturnos. Amazon EBS proporciona almacenamiento en bloque duradero, mientras que el almacenamiento de instancias de EC2 es efímero y pierde los datos cuando se detiene la instancia.",
+            "it": "Un database self-hosted su Amazon EC2 necessita archiviazione persistente affinché i dati sopravvivano allo spegnimento e riavvio notturni. Amazon EBS fornisce archiviazione a blocchi durevole, mentre l'archivio istanze di EC2 è effimero e perde i dati quando l'istanza viene arrestata."
+          }
+        },
+        {
+          "id": "q16",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which of the following is a correct relationship between regions, Availability Zones, and edge locations?",
+            "es": "¿Cuál de las siguientes es una relación correcta entre regiones, zonas de disponibilidad y ubicaciones de borde?",
+            "it": "Quale delle seguenti è una relazione corretta tra regioni, zone di disponibilità e edge location?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Data centers contain regions.",
+              "es": "Los centros de datos contienen regiones.",
+              "it": "I data center contengono regioni."
+            },
+            "B": {
+              "en": "Regions contain Availability Zones.",
+              "es": "Las regiones contienen zonas de disponibilidad.",
+              "it": "Le regioni contengono zone di disponibilità."
+            },
+            "C": {
+              "en": "Availability Zones contain edge locations.",
+              "es": "Las zonas de disponibilidad contienen ubicaciones de borde.",
+              "it": "Le zone di disponibilità contengono edge location."
+            },
+            "D": {
+              "en": "Edge locations contain regions.",
+              "es": "Las ubicaciones de borde contienen regiones.",
+              "it": "Le edge location contengono regioni."
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "A Region is a physical location made up of multiple, isolated Availability Zones, each with one or more data centers. Edge locations are separate points of presence used by services such as Amazon CloudFront to deliver content closer to users.",
+            "es": "Una región es una ubicación física formada por varias zonas de disponibilidad aisladas, cada una con uno o más centros de datos. Las ubicaciones de borde son puntos de presencia independientes que usan servicios como Amazon CloudFront para entregar contenido más cerca de los usuarios.",
+            "it": "Una regione è una posizione fisica composta da più zone di disponibilità isolate, ciascuna con uno o più data center. Le edge location sono punti di presenza separati utilizzati da servizi come Amazon CloudFront per distribuire contenuti più vicino agli utenti."
+          },
+          "referencia_url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/"
+        },
+        {
+          "id": "q17",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which AWS tools assist with estimating costs? (Choose three.)",
+            "es": "¿Qué herramientas de AWS ayudan a estimar costos? (Elige tres).",
+            "it": "Quali strumenti AWS aiutano a stimare i costi? (Scegli tre)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Detailed billing report",
+              "es": "Informe de facturación detallado",
+              "it": "Report di fatturazione dettagliato"
+            },
+            "B": {
+              "en": "Cost allocation tags",
+              "es": "Etiquetas de asignación de costos",
+              "it": "Tag di allocazione dei costi"
+            },
+            "C": {
+              "en": "AWS Simple Monthly Calculator",
+              "es": "AWS Simple Monthly Calculator",
+              "it": "AWS Simple Monthly Calculator"
+            },
+            "D": {
+              "en": "AWS Total Cost of Ownership (TCO) Calculator",
+              "es": "AWS Total Cost of Ownership (TCO) Calculator",
+              "it": "AWS Total Cost of Ownership (TCO) Calculator"
+            },
+            "E": {
+              "en": "AWS Pricing Calculator",
+              "es": "AWS Pricing Calculator",
+              "it": "AWS Pricing Calculator"
+            }
+          },
+          "respuesta_correcta": [
+            "C",
+            "D",
+            "E"
+          ],
+          "explicacion": {
+            "en": "AWS Simple Monthly Calculator and AWS Total Cost of Ownership (TCO) Calculator were the traditional tools for estimating monthly costs and comparing on-premises costs with AWS. The AWS Pricing Calculator is the current tool for creating and sharing cost estimates. Detailed billing reports and cost allocation tags are used to analyse costs already incurred.",
+            "es": "AWS Simple Monthly Calculator y AWS Total Cost of Ownership (TCO) Calculator eran las herramientas tradicionales para estimar costos mensuales y comparar los costos locales con AWS. AWS Pricing Calculator es la herramienta actual para crear y compartir estimaciones de costos. Los informes de facturación detallados y las etiquetas de asignación de costos se usan para analizar costos ya incurridos.",
+            "it": "AWS Simple Monthly Calculator e AWS Total Cost of Ownership (TCO) Calculator erano gli strumenti tradizionali per stimare i costi mensili e confrontare i costi on-premise con AWS. AWS Pricing Calculator è lo strumento attuale per creare e condividere stime di costo. I report di fatturazione dettagliati e i tag di allocazione dei costi servono ad analizzare costi già sostenuti."
+          }
+        },
+        {
+          "id": "q18",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which of the following are advantages of AWS consolidated billing? (Choose two.)",
+            "es": "¿Cuáles de las siguientes son ventajas de la facturación consolidada de AWS? (Elige dos).",
+            "it": "Quali delle seguenti sono vantaggi della fatturazione consolidata AWS? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "The ability to receive one bill for multiple accounts",
+              "es": "La posibilidad de recibir una sola factura para varias cuentas",
+              "it": "La possibilità di ricevere una sola fattura per più account"
+            },
+            "B": {
+              "en": "Service limits increasing by default in all accounts",
+              "es": "El aumento de los límites de servicio de forma predeterminada en todas las cuentas",
+              "it": "L'aumento predefinito dei limiti di servizio in tutti gli account"
+            },
+            "C": {
+              "en": "A fixed discount on the monthly bill",
+              "es": "Un descuento fijo en la factura mensual",
+              "it": "Uno sconto fisso sulla fattura mensile"
+            },
+            "D": {
+              "en": "Potential volume discounts, as usage in all accounts is combined",
+              "es": "Posibles descuentos por volumen, ya que se combina el uso de todas las cuentas",
+              "it": "Potenziali sconti volumetrici, poiché l'utilizzo di tutti gli account viene combinato"
+            },
+            "E": {
+              "en": "The automatic extension of the master account's AWS support plan to all accounts",
+              "es": "La extensión automática del plan de soporte de AWS de la cuenta maestra a todas las cuentas",
+              "it": "L'estensione automatica del piano di supporto AWS dell'account master a tutti gli account"
+            }
+          },
+          "respuesta_correcta": [
+            "A",
+            "D"
+          ],
+          "explicacion": {
+            "en": "Consolidated billing combines multiple AWS accounts under one management account, so you receive a single bill and the aggregated usage can qualify for volume discounts. It does not raise service limits by default, apply fixed discounts or extend support plans automatically.",
+            "es": "La facturación consolidada combina varias cuentas de AWS bajo una cuenta de administración, de modo que se recibe una sola factura y el uso agregado puede optar a descuentos por volumen. No eleva los límites de servicio de forma predeterminada, ni aplica descuentos fijos, ni extiende los planes de soporte automáticamente.",
+            "it": "La fatturazione consolidata combina più account AWS sotto un unico account di gestione, così si riceve una sola fattura e l'utilizzo aggregato può accedere a sconti volumetrici. Non aumenta i limiti di servizio per impostazione predefinita, non applica sconti fissi e non estende automaticamente i piani di supporto."
+          },
+          "referencia_url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html"
+        },
+        {
+          "id": "q19",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which of the following Reserved Instance (RI) pricing models provides the highest average savings compared to On-Demand pricing?",
+            "es": "¿Cuál de los siguientes modelos de precios de Reserved Instance (RI) ofrece el mayor ahorro medio en comparación con los precios On-Demand?",
+            "it": "Quale dei seguenti modelli di prezzo Reserved Instance (RI) offre il maggior risparmio medio rispetto ai prezzi On-Demand?"
+          },
+          "opciones": {
+            "A": {
+              "en": "One-year, No Upfront, Standard RI pricing",
+              "es": "Un año, sin pago inicial, Standard RI",
+              "it": "Un anno, senza pagamento anticipato, Standard RI"
+            },
+            "B": {
+              "en": "One-year, All Upfront, Convertible RI pricing",
+              "es": "Un año, pago total por adelantado, Convertible RI",
+              "it": "Un anno, pagamento completo anticipato, Convertible RI"
+            },
+            "C": {
+              "en": "Three-year, All Upfront, Standard RI pricing",
+              "es": "Tres años, pago total por adelantado, Standard RI",
+              "it": "Tre anni, pagamento completo anticipato, Standard RI"
+            },
+            "D": {
+              "en": "Three-year, No Upfront, Convertible RI pricing",
+              "es": "Tres años, sin pago inicial, Convertible RI",
+              "it": "Tre anni, senza pagamento anticipato, Convertible RI"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "The deepest discounts come from the longest term, the largest upfront payment and the least flexible RI type. A three-year, All Upfront Standard RI therefore provides the highest average savings compared with On-Demand pricing.",
+            "es": "Los mayores descuentos provienen del plazo más largo, el mayor pago por adelantado y el tipo de RI menos flexible. Por tanto, una Standard RI de tres años con pago total por adelantado ofrece el mayor ahorro medio frente a los precios On-Demand.",
+            "it": "Gli sconti più elevati derivano dalla durata più lunga, dal pagamento anticipato maggiore e dal tipo di RI meno flessibile. Una Standard RI di tre anni con pagamento completo anticipato offre quindi il maggior risparmio medio rispetto ai prezzi On-Demand."
+          },
+          "referencia_url": "https://aws.amazon.com/ec2/pricing/reserved-instances/pricing/"
+        },
+        {
+          "id": "q20",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Compared with costs in traditional and virtualized data centers, AWS has:",
+            "es": "En comparación con los costos de los centros de datos tradicionales y virtualizados, AWS tiene:",
+            "it": "Rispetto ai costi dei data center tradizionali e virtualizzati, AWS presenta:"
+          },
+          "opciones": {
+            "A": {
+              "en": "greater variable costs and greater upfront costs.",
+              "es": "mayores costos variables y mayores costos iniciales.",
+              "it": "costi variabili maggiori e costi iniziali maggiori."
+            },
+            "B": {
+              "en": "fixed usage costs and lower upfront costs.",
+              "es": "costos de uso fijos y menores costos iniciales.",
+              "it": "costi di utilizzo fissi e costi iniziali inferiori."
+            },
+            "C": {
+              "en": "lower variable costs and greater upfront costs.",
+              "es": "menores costos variables y mayores costos iniciales.",
+              "it": "costi variabili inferiori e costi iniziali maggiori."
+            },
+            "D": {
+              "en": "lower variable costs and lower upfront costs.",
+              "es": "menores costos variables y menores costos iniciales.",
+              "it": "costi variabili inferiori e costi iniziali inferiori."
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "With AWS you avoid large capital investments in data centers and hardware (lower upfront costs) and you pay only for the capacity you consume, which scales with demand (lower variable costs than over-provisioned on-premises infrastructure).",
+            "es": "Con AWS se evitan grandes inversiones de capital en centros de datos y hardware (menores costos iniciales) y se paga solo por la capacidad consumida, que escala con la demanda (menores costos variables que una infraestructura local sobredimensionada).",
+            "it": "Con AWS si evitano grandi investimenti in data center e hardware (costi iniziali inferiori) e si paga solo la capacità utilizzata, che si adatta alla domanda (costi variabili inferiori rispetto a un'infrastruttura on-premise sovradimensionata)."
+          },
+          "referencia_url": "https://d1.awsstatic.com/whitepapers/introduction-to-aws-cloud-economics-final.pdf"
+        },
+        {
+          "id": "q21",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "A characteristic of edge locations is that they:",
+            "es": "Una característica de las ubicaciones de borde es que:",
+            "it": "Una caratteristica delle edge location è che:"
+          },
+          "opciones": {
+            "A": {
+              "en": "host Amazon EC2 instances closer to users.",
+              "es": "alojan instancias de Amazon EC2 más cerca de los usuarios.",
+              "it": "ospitano istanze Amazon EC2 più vicine agli utenti."
+            },
+            "B": {
+              "en": "help lower latency and improve performance for users.",
+              "es": "ayudan a reducir la latencia y mejorar el rendimiento para los usuarios.",
+              "it": "aiutano a ridurre la latenza e migliorare le prestazioni per gli utenti."
+            },
+            "C": {
+              "en": "cache frequently changing data without reaching the origin server.",
+              "es": "almacenan en caché datos que cambian con frecuencia sin llegar al servidor de origen.",
+              "it": "memorizzano nella cache dati che cambiano frequentemente senza raggiungere il server di origine."
+            },
+            "D": {
+              "en": "refresh data changes daily.",
+              "es": "actualizan los cambios de datos a diario.",
+              "it": "aggiornano quotidianamente le modifiche ai dati."
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "Edge locations are points of presence close to users that cache content and terminate connections, reducing latency and improving performance. They do not host EC2 instances, and cached content is refreshed according to the configured TTL rather than only daily.",
+            "es": "Las ubicaciones de borde son puntos de presencia cercanos a los usuarios que almacenan contenido en caché y terminan conexiones, lo que reduce la latencia y mejora el rendimiento. No alojan instancias EC2 y el contenido en caché se actualiza según el TTL configurado, no solo a diario.",
+            "it": "Le edge location sono punti di presenza vicini agli utenti che memorizzano contenuti nella cache e terminano le connessioni, riducendo la latenza e migliorando le prestazioni. Non ospitano istanze EC2 e i contenuti in cache vengono aggiornati in base al TTL configurato, non solo quotidianamente."
+          },
+          "referencia_url": "https://www.edureka.co/community/600/what-is-an-edge-location-in-aws"
+        },
+        {
+          "id": "q22",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following can limit Amazon Simple Storage Service (Amazon S3) bucket access to specific users?",
+            "es": "¿Cuál de los siguientes elementos puede limitar el acceso a un bucket de Amazon Simple Storage Service (Amazon S3) a usuarios específicos?",
+            "it": "Quale dei seguenti elementi può limitare l'accesso a un bucket di Amazon Simple Storage Service (Amazon S3) a utenti specifici?"
+          },
+          "opciones": {
+            "A": {
+              "en": "A public and private key-pair",
+              "es": "Un par de claves pública y privada",
+              "it": "Una coppia di chiavi pubblica e privata"
+            },
+            "B": {
+              "en": "Amazon Inspector",
+              "es": "Amazon Inspector",
+              "it": "Amazon Inspector"
+            },
+            "C": {
+              "en": "AWS Identity and Access Management (IAM) policies",
+              "es": "Políticas de AWS Identity and Access Management (IAM)",
+              "it": "Policy di AWS Identity and Access Management (IAM)"
+            },
+            "D": {
+              "en": "Security Groups",
+              "es": "Grupos de seguridad",
+              "it": "Security group"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "IAM policies define which principals can perform which actions on specific resources, including S3 buckets and objects. S3 bucket policies work alongside IAM, while security groups apply to network traffic and Amazon Inspector is a vulnerability assessment service.",
+            "es": "Las políticas de IAM definen qué entidades pueden realizar qué acciones sobre recursos concretos, incluidos los buckets y objetos de S3. Las políticas de bucket de S3 funcionan junto con IAM, mientras que los grupos de seguridad se aplican al tráfico de red y Amazon Inspector es un servicio de evaluación de vulnerabilidades.",
+            "it": "Le policy IAM definiscono quali entità possono eseguire quali azioni su risorse specifiche, inclusi bucket e oggetti S3. Le policy dei bucket S3 funzionano insieme a IAM, mentre i security group si applicano al traffico di rete e Amazon Inspector è un servizio di valutazione delle vulnerabilità."
+          },
+          "referencia_url": "https://aws.amazon.com/blogs/security/how-to-restrict-amazon-s3-bucket-access-to-a-specific-iam-role/"
+        },
+        {
+          "id": "q23",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following security-related actions are available at no cost?",
+            "es": "¿Cuál de las siguientes acciones relacionadas con la seguridad está disponible sin costo?",
+            "it": "Quale delle seguenti azioni relative alla sicurezza è disponibile senza costi?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Calling AWS Support",
+              "es": "Llamar al soporte de AWS",
+              "it": "Chiamare il supporto AWS"
+            },
+            "B": {
+              "en": "Contacting AWS Professional Services to request a workshop",
+              "es": "Contactar con AWS Professional Services para solicitar un taller",
+              "it": "Contattare AWS Professional Services per richiedere un workshop"
+            },
+            "C": {
+              "en": "Accessing forums, blogs, and whitepapers",
+              "es": "Acceder a foros, blogs y documentos técnicos",
+              "it": "Accedere a forum, blog e whitepaper"
+            },
+            "D": {
+              "en": "Attending AWS classes at a local university",
+              "es": "Asistir a clases de AWS en una universidad local",
+              "it": "Partecipare a corsi AWS presso un'università locale"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS provides free access to forums, blogs, whitepapers and documentation as part of its public security and technical resources. Paid support plans, Professional Services engagements and formal training courses have associated costs.",
+            "es": "AWS ofrece acceso gratuito a foros, blogs, documentos técnicos y documentación como parte de sus recursos técnicos y de seguridad públicos. Los planes de soporte de pago, las contrataciones de Professional Services y los cursos de formación oficial tienen costos asociados.",
+            "it": "AWS offre accesso gratuito a forum, blog, whitepaper e documentazione come parte delle proprie risorse tecniche e di sicurezza pubbliche. I piani di supporto a pagamento, gli incarichi di Professional Services e i corsi di formazione ufficiali hanno costi associati."
+          }
+        },
+        {
+          "id": "q24",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which of the Reserved Instance (RI) pricing models can change the attributes of the RI as long as the exchange results in the creation of RIs of equal or greater value?",
+            "es": "¿Cuál de los modelos de precios de Reserved Instance (RI) puede cambiar los atributos de la RI siempre que el intercambio dé lugar a la creación de RI de valor igual o superior?",
+            "it": "Quale dei modelli di prezzo Reserved Instance (RI) può modificare gli attributi della RI purché lo scambio comporti la creazione di RI di valore uguale o superiore?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Dedicated RIs",
+              "es": "Dedicated RIs",
+              "it": "Dedicated RI"
+            },
+            "B": {
+              "en": "Scheduled RIs",
+              "es": "Scheduled RIs",
+              "it": "Scheduled RI"
+            },
+            "C": {
+              "en": "Convertible RIs",
+              "es": "Convertible RIs",
+              "it": "Convertible RI"
+            },
+            "D": {
+              "en": "Standard RIs",
+              "es": "Standard RIs",
+              "it": "Standard RI"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Convertible Reserved Instances let you exchange an RI for another RI with different attributes, such as instance family, operating system or tenancy, as long as the new RI is of equal or greater value. Standard RIs cannot be exchanged in this way.",
+            "es": "Las Convertible Reserved Instances permiten intercambiar una RI por otra con atributos diferentes, como familia de instancias, sistema operativo o tenencia, siempre que la nueva RI sea de valor igual o superior. Las Standard RI no se pueden intercambiar de este modo.",
+            "it": "Le Convertible Reserved Instance consentono di scambiare una RI con un'altra RI con attributi diversi, come famiglia di istanze, sistema operativo o tenancy, purché la nuova RI sia di valore uguale o superiore. Le Standard RI non possono essere scambiate in questo modo."
+          },
+          "referencia_url": "https://aws.amazon.com/ec2/pricing/reserved-instances/"
+        },
+        {
+          "id": "q25",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which AWS feature will reduce the customer's total cost of ownership (TCO)?",
+            "es": "¿Qué característica de AWS reducirá el costo total de propiedad (TCO) del cliente?",
+            "it": "Quale funzionalità AWS ridurrà il costo totale di proprietà (TCO) del cliente?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Shared responsibility security model",
+              "es": "Modelo de seguridad de responsabilidad compartida",
+              "it": "Modello di sicurezza a responsabilità condivisa"
+            },
+            "B": {
+              "en": "Single tenancy",
+              "es": "Tenencia única",
+              "it": "Tenancy singola"
+            },
+            "C": {
+              "en": "Elastic computing",
+              "es": "Computación elástica",
+              "it": "El calcolo elastico"
+            },
+            "D": {
+              "en": "Encryption",
+              "es": "Cifrado",
+              "it": "Crittografia"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Elastic computing lets you match capacity to demand, so you avoid paying for idle resources and reduce infrastructure costs over time. The shared responsibility model, single tenancy and encryption are important for security or isolation but do not by themselves lower TCO.",
+            "es": "La computación elástica permite ajustar la capacidad a la demanda, de modo que se evita pagar por recursos inactivos y se reducen los costos de infraestructura con el tiempo. El modelo de responsabilidad compartida, la tenencia única y el cifrado son importantes para la seguridad o el aislamiento, pero no reducen por sí mismos el TCO.",
+            "it": "Il calcolo elastico consente di adattare la capacità alla domanda, evitando di pagare risorse inattive e riducendo i costi infrastrutturali nel tempo. Il modello di responsabilità condivisa, la tenancy singola e la crittografia sono importanti per sicurezza o isolamento, ma non riducono di per sé il TCO."
+          }
+        },
+        {
+          "id": "q26",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following services will automatically scale with an expected increase in web traffic?",
+            "es": "¿Cuál de los siguientes servicios escalará automáticamente con un aumento previsto del tráfico web?",
+            "it": "Quale dei seguenti servizi si scala automaticamente con un previsto aumento del traffico web?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS CodePipeline",
+              "es": "AWS CodePipeline",
+              "it": "AWS CodePipeline"
+            },
+            "B": {
+              "en": "Elastic Load Balancing",
+              "es": "Elastic Load Balancing",
+              "it": "Elastic Load Balancing"
+            },
+            "C": {
+              "en": "Amazon EBS",
+              "es": "Amazon EBS",
+              "it": "Amazon EBS"
+            },
+            "D": {
+              "en": "AWS Direct Connect",
+              "es": "AWS Direct Connect",
+              "it": "AWS Direct Connect"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "Elastic Load Balancing automatically distributes incoming traffic across multiple targets and scales its capacity to handle changes in traffic. CodePipeline is a CI/CD service, EBS is block storage and Direct Connect is a dedicated network connection.",
+            "es": "Elastic Load Balancing distribuye automáticamente el tráfico entrante entre varios destinos y escala su capacidad para manejar cambios en el tráfico. CodePipeline es un servicio de CI/CD, EBS es almacenamiento en bloque y Direct Connect es una conexión de red dedicada.",
+            "it": "Elastic Load Balancing distribuisce automaticamente il traffico in ingresso su più destinazioni e scala la propria capacità per gestire le variazioni di traffico. CodePipeline è un servizio CI/CD, EBS è archiviazione a blocchi e Direct Connect è una connessione di rete dedicata."
+          },
+          "referencia_url": "https://aws.amazon.com/elasticloadbalancing/"
+        },
+        {
+          "id": "q27",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Where are AWS compliance documents, such as an SOC 1 report, located?",
+            "es": "¿Dónde se encuentran los documentos de cumplimiento de AWS, como un informe SOC 1?",
+            "it": "Dove si trovano i documenti di conformità AWS, come un report SOC 1?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Inspector",
+              "es": "Amazon Inspector",
+              "it": "Amazon Inspector"
+            },
+            "B": {
+              "en": "AWS CloudTrail",
+              "es": "AWS CloudTrail",
+              "it": "AWS CloudTrail"
+            },
+            "C": {
+              "en": "AWS Artifact",
+              "es": "AWS Artifact",
+              "it": "AWS Artifact"
+            },
+            "D": {
+              "en": "AWS Certificate Manager",
+              "es": "AWS Certificate Manager",
+              "it": "AWS Certificate Manager"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS Artifact is the central self-service portal where customers can download AWS compliance reports and certifications, such as SOC reports and ISO certificates. Inspector, CloudTrail and Certificate Manager do not provide compliance documentation.",
+            "es": "AWS Artifact es el portal central de autoservicio donde los clientes pueden descargar informes y certificaciones de cumplimiento de AWS, como informes SOC y certificados ISO. Inspector, CloudTrail y Certificate Manager no proporcionan documentación de cumplimiento.",
+            "it": "AWS Artifact è il portale self-service centrale dove i clienti possono scaricare report e certificazioni di conformità AWS, come report SOC e certificati ISO. Inspector, CloudTrail e Certificate Manager non forniscono documentazione di conformità."
+          },
+          "referencia_url": "https://aws.amazon.com/compliance/soc-faqs/"
+        },
+        {
+          "id": "q28",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Under the AWS shared responsibility model, which of the following activities are the customer's responsibility? (Choose two.)",
+            "es": "Según el modelo de responsabilidad compartida de AWS, ¿cuáles de las siguientes actividades son responsabilidad del cliente? (Elige dos).",
+            "it": "Secondo il modello di responsabilità condivisa AWS, quali delle seguenti attività sono di responsabilità del cliente? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Patching operating system components for Amazon Relational Database Service (Amazon RDS)",
+              "es": "Aplicar parches a los componentes del sistema operativo de Amazon Relational Database Service (Amazon RDS)",
+              "it": "Applicare patch ai componenti del sistema operativo per Amazon Relational Database Service (Amazon RDS)"
+            },
+            "B": {
+              "en": "Encrypting data on the client-side",
+              "es": "Cifrar datos en el lado del cliente",
+              "it": "Crittografare i dati lato client"
+            },
+            "C": {
+              "en": "Training the data center staff",
+              "es": "Formar al personal del centro de datos",
+              "it": "Formare il personale del data center"
+            },
+            "D": {
+              "en": "Configuring Network Access Control Lists (ACL)",
+              "es": "Configurar listas de control de acceso (ACL) de red",
+              "it": "Configurare le liste di controllo degli accessi (ACL) di rete"
+            },
+            "E": {
+              "en": "Maintaining environmental controls within a data center",
+              "es": "Mantener los controles ambientales dentro de un centro de datos",
+              "it": "Mantenere i controlli ambientali all'interno di un data center"
+            }
+          },
+          "respuesta_correcta": [
+            "B",
+            "D"
+          ],
+          "explicacion": {
+            "en": "Customers are responsible for security in the cloud, which includes encrypting their data and configuring network controls such as security groups and Network ACLs. AWS handles the physical data centers, environmental controls, staff training and, for managed services such as RDS, the underlying operating system.",
+            "es": "Los clientes son responsables de la seguridad en la nube, lo que incluye cifrar sus datos y configurar controles de red como grupos de seguridad y listas de control de acceso de red. AWS se encarga de los centros de datos físicos, los controles ambientales, la formación del personal y, en servicios gestionados como RDS, del sistema operativo subyacente.",
+            "it": "I clienti sono responsabili della sicurezza nel cloud, che comprende la crittografia dei propri dati e la configurazione dei controlli di rete come security group e ACL di rete. AWS gestisce i data center fisici, i controlli ambientali, la formazione del personale e, per servizi gestiti come RDS, il sistema operativo sottostante."
+          },
+          "referencia_url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+        },
+        {
+          "id": "q29",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which is a recommended pattern for designing a highly available architecture on AWS?",
+            "es": "¿Cuál es un patrón recomendado para diseñar una arquitectura de alta disponibilidad en AWS?",
+            "it": "Qual è un modello consigliato per progettare un'architettura ad alta disponibilità su AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Ensure that components have low-latency network connectivity.",
+              "es": "Garantizar que los componentes tengan conectividad de red de baja latencia.",
+              "it": "Garantire che i componenti abbiano connettività di rete a bassa latenza."
+            },
+            "B": {
+              "en": "Run enough Amazon EC2 instances to operate at peak load.",
+              "es": "Ejecutar suficientes instancias de Amazon EC2 para operar a plena carga.",
+              "it": "Eseguire istanze Amazon EC2 sufficienti per operare a pieno carico."
+            },
+            "C": {
+              "en": "Ensure that the application is designed to accommodate failure of any single component.",
+              "es": "Garantizar que la aplicación esté diseñada para tolerar el fallo de cualquier componente individual.",
+              "it": "Garantire che l'applicazione sia progettata per tollerare il guasto di qualsiasi singolo componente."
+            },
+            "D": {
+              "en": "Use a monolithic application that handles all operations.",
+              "es": "Usar una aplicación monolítica que gestione todas las operaciones.",
+              "it": "Utilizzare un'applicazione monolitica che gestisce tutte le operazioni."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "High availability means designing for failure: assume that any single component can fail and build redundancy so the workload remains available. Over-provisioning for peak load is costly, while a monolith creates a single point of failure.",
+            "es": "La alta disponibilidad implica diseñar para el fallo: asumir que cualquier componente individual puede fallar y crear redundancia para que la carga de trabajo siga disponible. Sobredimensionar para la carga máxima resulta costoso, mientras que un monolito crea un único punto de fallo.",
+            "it": "L'alta disponibilità significa progettare per il guasto: presupporre che qualsiasi singolo componente possa guastarsi e creare ridondanza affinché il carico di lavoro rimanga disponibile. Il sovradimensionamento per il picco è costoso, mentre un monolite crea un singolo punto di guasto."
+          }
+        },
+        {
+          "id": "q30",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "According to best practices, how should an application be designed to run in the AWS Cloud?",
+            "es": "Según las buenas prácticas, ¿cómo debería diseñarse una aplicación para ejecutarse en AWS Cloud?",
+            "it": "Secondo le best practice, come dovrebbe essere progettata un'applicazione per essere eseguita su AWS Cloud?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Use tightly coupled components.",
+              "es": "Usar componentes fuertemente acoplados.",
+              "it": "Utilizzare componenti strettamente accoppiati."
+            },
+            "B": {
+              "en": "Use loosely coupled components.",
+              "es": "Usar componentes débilmente acoplados.",
+              "it": "Utilizzare componenti debolmente accoppiati."
+            },
+            "C": {
+              "en": "Use infrequently coupled components.",
+              "es": "Usar componentes acoplados con poca frecuencia.",
+              "it": "Utilizzare componenti accoppiati raramente."
+            },
+            "D": {
+              "en": "Use frequently coupled components.",
+              "es": "Usar componentes acoplados con frecuencia.",
+              "it": "Utilizzare componenti accoppiati frequentemente."
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "Loosely coupled components interact through well-defined interfaces such as queues, events or APIs, so a failure or change in one component does not break the others. This improves resilience, scalability and independent deployment.",
+            "es": "Los componentes débilmente acoplados interactúan mediante interfaces bien definidas, como colas, eventos o API, de modo que un fallo o cambio en un componente no rompe los demás. Esto mejora la resiliencia, la escalabilidad y el despliegue independiente.",
+            "it": "I componenti debolmente accoppiati interagiscono tramite interfacce ben definite come code, eventi o API, così un guasto o una modifica in un componente non compromette gli altri. Questo migliora resilienza, scalabilità e distribuzione indipendente."
+          },
+          "referencia_url": "https://d1.awsstatic.com/whitepapers/AWS_Cloud_Best_Practices.pdf"
+        },
+        {
+          "id": "q31",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "AWS supports which of the following methods to add security to Identity and Access Management (IAM) users? (Choose two.)",
+            "es": "¿Cuáles de los siguientes métodos admite AWS para añadir seguridad a los usuarios de Identity and Access Management (IAM)? (Elige dos).",
+            "it": "Quali dei seguenti metodi AWS supporta per aggiungere sicurezza agli utenti di Identity and Access Management (IAM)? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Implementing Amazon Rekognition",
+              "es": "Implementar Amazon Rekognition",
+              "it": "Implementare Amazon Rekognition"
+            },
+            "B": {
+              "en": "Using AWS Shield-protected resources",
+              "es": "Usar recursos protegidos por AWS Shield",
+              "it": "Utilizzare risorse protette da AWS Shield"
+            },
+            "C": {
+              "en": "Blocking access with Security Groups",
+              "es": "Bloquear el acceso con grupos de seguridad",
+              "it": "Bloccare l'accesso con i security group"
+            },
+            "D": {
+              "en": "Using Multi-Factor Authentication (MFA)",
+              "es": "Usar autenticación multifactor (MFA)",
+              "it": "Utilizzare l'autenticazione a più fattori (MFA)"
+            },
+            "E": {
+              "en": "Enforcing password strength and expiration",
+              "es": "Aplicar requisitos de fortaleza y caducidad de contraseñas",
+              "it": "Applicare requisiti di robustezza e scadenza delle password"
+            }
+          },
+          "respuesta_correcta": [
+            "D",
+            "E"
+          ],
+          "explicacion": {
+            "en": "IAM supports MFA devices to require a second factor at sign-in and password policies that enforce complexity, length and expiration for IAM users. Rekognition, Shield and security groups protect workloads or network traffic rather than IAM user credentials.",
+            "es": "IAM admite dispositivos MFA para exigir un segundo factor al iniciar sesión y políticas de contraseñas que aplican complejidad, longitud y caducidad a los usuarios de IAM. Rekognition, Shield y los grupos de seguridad protegen cargas de trabajo o tráfico de red, no las credenciales de usuarios de IAM.",
+            "it": "IAM supporta dispositivi MFA per richiedere un secondo fattore all'accesso e policy delle password che impongono complessità, lunghezza e scadenza per gli utenti IAM. Rekognition, Shield e i security group proteggono carichi di lavoro o traffico di rete, non le credenziali degli utenti IAM."
+          }
+        },
+        {
+          "id": "q32",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which AWS services should be used for read/write of constantly changing data? (Choose two.)",
+            "es": "¿Qué servicios de AWS deberían usarse para la lectura y escritura de datos en constante cambio? (Elige dos).",
+            "it": "Quali servizi AWS dovrebbero essere usati per la lettura e scrittura di dati in costante cambiamento? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Glacier",
+              "es": "Amazon Glacier",
+              "it": "Amazon Glacier"
+            },
+            "B": {
+              "en": "Amazon RDS",
+              "es": "Amazon RDS",
+              "it": "Amazon RDS"
+            },
+            "C": {
+              "en": "AWS Snowball",
+              "es": "AWS Snowball",
+              "it": "AWS Snowball"
+            },
+            "D": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "E": {
+              "en": "Amazon EFS",
+              "es": "Amazon EFS",
+              "it": "Amazon EFS"
+            }
+          },
+          "respuesta_correcta": [
+            "B",
+            "E"
+          ],
+          "explicacion": {
+            "en": "Amazon RDS provides managed relational databases for transactional read/write workloads, and Amazon EFS provides a scalable shared file system that supports concurrent reads and writes. Glacier and Snowball are for archival or data transfer, and Redshift is optimised for analytics.",
+            "es": "Amazon RDS proporciona bases de datos relacionales gestionadas para cargas transaccionales de lectura y escritura, y Amazon EFS ofrece un sistema de archivos compartido y escalable que admite lecturas y escrituras concurrentes. Glacier y Snowball son para archivo o transferencia de datos, y Redshift está optimizado para analítica.",
+            "it": "Amazon RDS fornisce database relazionali gestiti per carichi transazionali di lettura e scrittura, mentre Amazon EFS offre un file system condiviso e scalabile che supporta letture e scritture concorrenti. Glacier e Snowball servono per archiviazione o trasferimento dati, e Redshift è ottimizzato per l'analitica."
+          }
+        },
+        {
+          "id": "q33",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "What is one of the advantages of the Amazon Relational Database Service (Amazon RDS)?",
+            "es": "¿Cuál es una de las ventajas de Amazon Relational Database Service (Amazon RDS)?",
+            "it": "Qual è uno dei vantaggi di Amazon Relational Database Service (Amazon RDS)?"
+          },
+          "opciones": {
+            "A": {
+              "en": "It simplifies relational database administration tasks.",
+              "es": "Simplifica las tareas de administración de bases de datos relacionales.",
+              "it": "Semplifica le attività di amministrazione dei database relazionali."
+            },
+            "B": {
+              "en": "It provides 99.99999999999% reliability and durability.",
+              "es": "Proporciona una fiabilidad y durabilidad del 99,99999999999 %.",
+              "it": "Fornisce affidabilità e durabilità del 99,99999999999%."
+            },
+            "C": {
+              "en": "It automatically scales databases for loads.",
+              "es": "Escala automáticamente las bases de datos para las cargas.",
+              "it": "Scala automaticamente i database per i carichi."
+            },
+            "D": {
+              "en": "It enables users to dynamically adjust CPU and RAM resources.",
+              "es": "Permite a los usuarios ajustar dinámicamente los recursos de CPU y RAM.",
+              "it": "Consente agli utenti di regolare dinamicamente le risorse CPU e RAM."
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Amazon RDS is a managed service that automates routine administration tasks such as provisioning, patching, backups and failover. Some engines offer scaling options, but automatic CPU and RAM adjustment and eleven nines of durability are not general RDS characteristics.",
+            "es": "Amazon RDS es un servicio gestionado que automatiza tareas rutinarias de administración como el aprovisionamiento, la aplicación de parches, las copias de seguridad y la conmutación por error. Algunos motores ofrecen opciones de escalado, pero el ajuste automático de CPU y RAM y once nueves de durabilidad no son características generales de RDS.",
+            "it": "Amazon RDS è un servizio gestito che automatizza attività amministrative di routine come provisioning, patch, backup e failover. Alcuni motori offrono opzioni di scalabilità, ma la regolazione automatica di CPU e RAM e undici nove di durabilità non sono caratteristiche generali di RDS."
+          }
+        },
+        {
+          "id": "q34",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "A customer needs to run a MySQL database that easily scales. Which AWS service should they use?",
+            "es": "Un cliente necesita ejecutar una base de datos MySQL que escale fácilmente. ¿Qué servicio de AWS debería usar?",
+            "it": "Un cliente deve eseguire un database MySQL che si scala facilmente. Quale servizio AWS dovrebbe usare?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Aurora",
+              "es": "Amazon Aurora",
+              "it": "Amazon Aurora"
+            },
+            "B": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "C": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            },
+            "D": {
+              "en": "Amazon ElastiCache",
+              "es": "Amazon ElastiCache",
+              "it": "Amazon ElastiCache"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Amazon Aurora is a MySQL- and PostgreSQL-compatible relational database built for the cloud, with storage that scales automatically and options such as Aurora Serverless. Redshift is a data warehouse, DynamoDB is NoSQL and ElastiCache is an in-memory cache.",
+            "es": "Amazon Aurora es una base de datos relacional compatible con MySQL y PostgreSQL creada para la nube, con almacenamiento que escala automáticamente y opciones como Aurora Serverless. Redshift es un almacén de datos, DynamoDB es NoSQL y ElastiCache es una caché en memoria.",
+            "it": "Amazon Aurora è un database relazionale compatibile con MySQL e PostgreSQL progettato per il cloud, con archiviazione che scala automaticamente e opzioni come Aurora Serverless. Redshift è un data warehouse, DynamoDB è NoSQL ed ElastiCache è una cache in memoria."
+          },
+          "referencia_url": "https://aws.amazon.com/rds/aurora/serverless/"
+        },
+        {
+          "id": "q35",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which of the following components of the AWS Global Infrastructure consists of one or more discrete data centers interconnected through low latency links?",
+            "es": "¿Cuál de los siguientes componentes de la infraestructura global de AWS consta de uno o más centros de datos independientes interconectados mediante enlaces de baja latencia?",
+            "it": "Quale dei seguenti componenti dell'infrastruttura globale AWS è costituito da uno o più data center distinti interconnessi tramite collegamenti a bassa latenza?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Availability Zone",
+              "es": "Zona de disponibilidad",
+              "it": "Zona di disponibilità"
+            },
+            "B": {
+              "en": "Edge location",
+              "es": "Ubicación de borde",
+              "it": "Edge location"
+            },
+            "C": {
+              "en": "Region",
+              "es": "Región",
+              "it": "Regione"
+            },
+            "D": {
+              "en": "Private networking",
+              "es": "Red privada",
+              "it": "Rete privata"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "An Availability Zone consists of one or more discrete data centers with redundant power, networking and connectivity, interconnected through low-latency links. A Region is a group of Availability Zones, and an edge location is a separate point of presence.",
+            "es": "Una zona de disponibilidad consta de uno o más centros de datos independientes con energía, redes y conectividad redundantes, interconectados mediante enlaces de baja latencia. Una región es un grupo de zonas de disponibilidad, y una ubicación de borde es un punto de presencia independiente.",
+            "it": "Una zona di disponibilità è costituita da uno o più data center distinti con alimentazione, rete e connettività ridondanti, interconnessi tramite collegamenti a bassa latenza. Una regione è un gruppo di zone di disponibilità, mentre un'edge location è un punto di presenza separato."
+          },
+          "referencia_url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/global-infrastructure.html"
+        },
+        {
+          "id": "q36",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following is a shared control between the customer and AWS?",
+            "es": "¿Cuál de los siguientes es un control compartido entre el cliente y AWS?",
+            "it": "Quale dei seguenti è un controllo condiviso tra il cliente e AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Providing a key for Amazon S3 client-side encryption",
+              "es": "Proporcionar una clave para el cifrado del lado del cliente de Amazon S3",
+              "it": "Fornire una chiave per la crittografia lato client di Amazon S3"
+            },
+            "B": {
+              "en": "Configuration of an Amazon EC2 instance",
+              "es": "Configuración de una instancia de Amazon EC2",
+              "it": "Configurazione di un'istanza Amazon EC2"
+            },
+            "C": {
+              "en": "Environmental controls of physical AWS data centers",
+              "es": "Controles ambientales de los centros de datos físicos de AWS",
+              "it": "Controlli ambientali dei data center fisici AWS"
+            },
+            "D": {
+              "en": "Awareness and training",
+              "es": "Concienciación y formación",
+              "it": "Consapevolezza e formazione"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Awareness and training is a shared control: AWS trains its employees and the customer must train its own users on security responsibilities. Providing encryption keys and configuring EC2 instances are customer responsibilities, while environmental controls are AWS responsibilities.",
+            "es": "La concienciación y la formación es un control compartido: AWS forma a sus empleados y el cliente debe formar a sus propios usuarios sobre las responsabilidades de seguridad. Proporcionar claves de cifrado y configurar instancias EC2 son responsabilidades del cliente, mientras que los controles ambientales son responsabilidades de AWS.",
+            "it": "Consapevolezza e formazione è un controllo condiviso: AWS forma i propri dipendenti e il cliente deve formare i propri utenti sulle responsabilità di sicurezza. Fornire chiavi di crittografia e configurare istanze EC2 sono responsabilità del cliente, mentre i controlli ambientali sono responsabilità di AWS."
+          },
+          "referencia_url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+        },
+        {
+          "id": "q37",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "How many Availability Zones should compute resources be provisioned across to achieve high availability?",
+            "es": "¿En cuántas zonas de disponibilidad deberían aprovisionarse los recursos de cómputo para lograr alta disponibilidad?",
+            "it": "Su quante zone di disponibilità dovrebbero essere distribuite le risorse di calcolo per ottenere alta disponibilità?"
+          },
+          "opciones": {
+            "A": {
+              "en": "A minimum of one",
+              "es": "Un mínimo de una",
+              "it": "Un minimo di una"
+            },
+            "B": {
+              "en": "A minimum of two",
+              "es": "Un mínimo de dos",
+              "it": "Un minimo di due"
+            },
+            "C": {
+              "en": "A minimum of three",
+              "es": "Un mínimo de tres",
+              "it": "Un minimo di tre"
+            },
+            "D": {
+              "en": "A minimum of four or more",
+              "es": "Un mínimo de cuatro o más",
+              "it": "Un minimo di quattro o più"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "To achieve high availability, provision resources across at least two Availability Zones so that the workload can continue running if one zone fails. Using only one zone leaves a single point of failure.",
+            "es": "Para lograr alta disponibilidad, aprovisiona recursos en al menos dos zonas de disponibilidad para que la carga de trabajo pueda seguir funcionando si falla una zona. Usar solo una zona deja un único punto de fallo.",
+            "it": "Per ottenere alta disponibilità, distribuisci le risorse su almeno due zone di disponibilità, così il carico di lavoro può continuare a funzionare se una zona si guasta. Utilizzare una sola zona lascia un singolo punto di guasto."
+          }
+        },
+        {
+          "id": "q38",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "One of the advantages to moving infrastructure from an on-premises data center to the AWS Cloud is:",
+            "es": "Una de las ventajas de trasladar la infraestructura de un centro de datos local a AWS Cloud es:",
+            "it": "Uno dei vantaggi dello spostamento dell'infrastruttura da un data center on-premise ad AWS Cloud è:"
+          },
+          "opciones": {
+            "A": {
+              "en": "it allows the business to eliminate IT bills.",
+              "es": "permite a la empresa eliminar las facturas de TI.",
+              "it": "consente all'azienda di eliminare le bollette IT."
+            },
+            "B": {
+              "en": "it allows the business to put a server in each customer's data center.",
+              "es": "permite a la empresa colocar un servidor en el centro de datos de cada cliente.",
+              "it": "consente all'azienda di collocare un server nel data center di ogni cliente."
+            },
+            "C": {
+              "en": "it allows the business to focus on business activities.",
+              "es": "permite a la empresa centrarse en las actividades del negocio.",
+              "it": "consente all'azienda di concentrarsi sulle attività di business."
+            },
+            "D": {
+              "en": "it allows the business to leave servers unpatched.",
+              "es": "permite a la empresa dejar los servidores sin parches.",
+              "it": "consente all'azienda di lasciare i server senza patch."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Moving to AWS reduces the operational burden of running physical infrastructure, so the business can focus on activities that create value for customers instead of data center maintenance. It does not eliminate IT costs or remove the need to patch guest systems.",
+            "es": "Migrar a AWS reduce la carga operativa de gestionar infraestructura física, de modo que la empresa puede centrarse en actividades que aportan valor a los clientes en lugar del mantenimiento del centro de datos. No elimina los costos de TI ni suprime la necesidad de aplicar parches a los sistemas invitados.",
+            "it": "Passare ad AWS riduce l'onere operativo della gestione dell'infrastruttura fisica, così l'azienda può concentrarsi su attività che creano valore per i clienti invece della manutenzione del data center. Non elimina i costi IT né rimuove la necessità di applicare patch ai sistemi guest."
+          }
+        },
+        {
+          "id": "q39",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "What is the lowest-cost, durable storage option for retaining database backups for immediate retrieval?",
+            "es": "¿Cuál es la opción de almacenamiento duradero de menor costo para conservar copias de seguridad de bases de datos con recuperación inmediata?",
+            "it": "Qual è l'opzione di archiviazione durevole a costo più basso per conservare backup di database con recupero immediato?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            },
+            "B": {
+              "en": "Amazon Glacier",
+              "es": "Amazon Glacier",
+              "it": "Amazon Glacier"
+            },
+            "C": {
+              "en": "Amazon EBS",
+              "es": "Amazon EBS",
+              "it": "Amazon EBS"
+            },
+            "D": {
+              "en": "Amazon EC2 Instance Store",
+              "es": "Almacenamiento de instancias de Amazon EC2",
+              "it": "Archivio istanze di Amazon EC2"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 provides durable, low-cost object storage with immediate access, making it suitable for database backups that must be restored quickly. Glacier is cheaper but retrieval is not immediate, EBS is tied to instances and instance store is ephemeral.",
+            "es": "Amazon S3 ofrece almacenamiento de objetos duradero y de bajo costo con acceso inmediato, lo que lo hace adecuado para copias de seguridad de bases de datos que deben restaurarse rápidamente. Glacier es más barato pero la recuperación no es inmediata, EBS está vinculado a instancias y el almacenamiento de instancias es efímero.",
+            "it": "Amazon S3 offre archiviazione di oggetti durevole e a basso costo con accesso immediato, rendendola adatta a backup di database che devono essere ripristinati rapidamente. Glacier è più economico ma il recupero non è immediato, EBS è legato alle istanze e l'archivio istanze è effimero."
+          }
+        },
+        {
+          "id": "q40",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which AWS IAM feature allows developers to access AWS services through the AWS CLI?",
+            "es": "¿Qué característica de AWS IAM permite a los desarrolladores acceder a los servicios de AWS mediante la AWS CLI?",
+            "it": "Quale funzionalità di AWS IAM consente agli sviluppatori di accedere ai servizi AWS tramite la AWS CLI?"
+          },
+          "opciones": {
+            "A": {
+              "en": "API keys",
+              "es": "Claves de API",
+              "it": "Chiavi API"
+            },
+            "B": {
+              "en": "Access keys",
+              "es": "Claves de acceso",
+              "it": "Chiavi di accesso"
+            },
+            "C": {
+              "en": "User names/Passwords",
+              "es": "Nombres de usuario y contraseñas",
+              "it": "Nomi utente e password"
+            },
+            "D": {
+              "en": "SSH keys",
+              "es": "Claves SSH",
+              "it": "Chiavi SSH"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "IAM access keys consist of an access key ID and a secret access key and are used to sign programmatic requests made with the AWS CLI, SDKs or APIs. User names and passwords are for the console, while SSH keys are used to connect to EC2 instances.",
+            "es": "Las claves de acceso de IAM constan de un ID de clave de acceso y una clave de acceso secreta y se usan para firmar solicitudes programáticas realizadas con la AWS CLI, los SDK o las API. Los nombres de usuario y contraseñas son para la consola, mientras que las claves SSH se usan para conectarse a instancias EC2.",
+            "it": "Le chiavi di accesso IAM sono composte da un access key ID e da una secret access key e vengono usate per firmare le richieste programmatiche effettuate con AWS CLI, SDK o API. Nomi utente e password servono per la console, mentre le chiavi SSH servono per connettersi alle istanze EC2."
+          },
+          "referencia_url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html"
+        },
+        {
+          "id": "q41",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following is a fast and reliable NoSQL database service?",
+            "es": "¿Cuál de los siguientes es un servicio de base de datos NoSQL rápido y fiable?",
+            "it": "Quale dei seguenti è un servizio di database NoSQL veloce e affidabile?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "B": {
+              "en": "Amazon RDS",
+              "es": "Amazon RDS",
+              "it": "Amazon RDS"
+            },
+            "C": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            },
+            "D": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Amazon DynamoDB is a fully managed, key-value and document NoSQL database designed for single-digit millisecond performance at any scale. Redshift is a data warehouse, RDS is relational and S3 is object storage.",
+            "es": "Amazon DynamoDB es una base de datos NoSQL de clave-valor y de documentos totalmente gestionada, diseñada para un rendimiento de milisegundos de un dígito a cualquier escala. Redshift es un almacén de datos, RDS es relacional y S3 es almacenamiento de objetos.",
+            "it": "Amazon DynamoDB è un database NoSQL key-value e documentale completamente gestito, progettato per prestazioni nell'ordine dei millisecondi a qualsiasi scala. Redshift è un data warehouse, RDS è relazionale e S3 è archiviazione di oggetti."
+          },
+          "referencia_url": "https://aws.amazon.com/dynamodb/"
+        },
+        {
+          "id": "q42",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "What is an example of agility in the AWS Cloud?",
+            "es": "¿Cuál es un ejemplo de agilidad en AWS Cloud?",
+            "it": "Qual è un esempio di agilità in AWS Cloud?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Access to multiple instance types",
+              "es": "Acceso a varios tipos de instancias",
+              "it": "Accesso a più tipi di istanze"
+            },
+            "B": {
+              "en": "Access to managed services",
+              "es": "Acceso a servicios gestionados",
+              "it": "Accesso a servizi gestiti"
+            },
+            "C": {
+              "en": "Using Consolidated Billing to produce one bill",
+              "es": "Usar facturación consolidada para generar una sola factura",
+              "it": "Utilizzare la fatturazione consolidata per produrre una sola fattura"
+            },
+            "D": {
+              "en": "Decreased acquisition time for new compute resources",
+              "es": "Menor tiempo de adquisición de nuevos recursos de cómputo",
+              "it": "Tempo di acquisizione ridotto per nuove risorse di calcolo"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Agility is the ability to respond quickly to changing needs. In AWS Cloud, new compute resources can be provisioned in minutes instead of waiting weeks for physical hardware, which decreases acquisition time and speeds up experimentation.",
+            "es": "La agilidad es la capacidad de responder rápidamente a necesidades cambiantes. En AWS Cloud, los nuevos recursos de cómputo se pueden aprovisionar en minutos en lugar de esperar semanas por hardware físico, lo que reduce el tiempo de adquisición y acelera la experimentación.",
+            "it": "L'agilità è la capacità di rispondere rapidamente a esigenze in evoluzione. In AWS Cloud, nuove risorse di calcolo possono essere fornite in pochi minuti invece di attendere settimane per hardware fisico, riducendo i tempi di acquisizione e accelerando la sperimentazione."
+          },
+          "referencia_url": "https://aws.amazon.com/blogs/enterprise-strategy/risk-is-lack-of-agility/"
+        },
+        {
+          "id": "q43",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which service should a customer use to consolidate and centrally manage multiple AWS accounts?",
+            "es": "¿Qué servicio debería usar un cliente para consolidar y gestionar de forma centralizada varias cuentas de AWS?",
+            "it": "Quale servizio dovrebbe usare un cliente per consolidare e gestire centralmente più account AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS IAM",
+              "es": "AWS IAM",
+              "it": "AWS IAM"
+            },
+            "B": {
+              "en": "AWS Organizations",
+              "es": "AWS Organizations",
+              "it": "AWS Organizations"
+            },
+            "C": {
+              "en": "AWS Schema Conversion Tool",
+              "es": "AWS Schema Conversion Tool",
+              "it": "AWS Schema Conversion Tool"
+            },
+            "D": {
+              "en": "AWS Config",
+              "es": "AWS Config",
+              "it": "AWS Config"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "AWS Organizations lets you create and centrally manage multiple AWS accounts, apply service control policies and use consolidated billing. IAM manages identities, Config tracks resource configuration and the Schema Conversion Tool helps migrate databases.",
+            "es": "AWS Organizations permite crear y gestionar centralmente varias cuentas de AWS, aplicar políticas de control de servicios y usar facturación consolidada. IAM gestiona identidades, Config rastrea la configuración de recursos y Schema Conversion Tool ayuda a migrar bases de datos.",
+            "it": "AWS Organizations consente di creare e gestire centralmente più account AWS, applicare service control policy e usare la fatturazione consolidata. IAM gestisce le identità, Config traccia la configurazione delle risorse e Schema Conversion Tool aiuta a migrare i database."
+          },
+          "referencia_url": "https://aws.amazon.com/organizations/"
+        },
+        {
+          "id": "q44",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "What approach to transcoding a large number of individual video files adheres to AWS architecture principles?",
+            "es": "¿Qué enfoque para transcodificar una gran cantidad de archivos de vídeo individuales se ajusta a los principios de arquitectura de AWS?",
+            "it": "Quale approccio alla transcodifica di un gran numero di singoli file video rispetta i principi architetturali di AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Using many instances in parallel",
+              "es": "Usar muchas instancias en paralelo",
+              "it": "Utilizzare molte istanze in parallelo"
+            },
+            "B": {
+              "en": "Using a single large instance during off-peak hours",
+              "es": "Usar una única instancia grande fuera de las horas punta",
+              "it": "Utilizzare una singola istanza grande nelle ore non di punta"
+            },
+            "C": {
+              "en": "Using dedicated hardware",
+              "es": "Usar hardware dedicado",
+              "it": "Utilizzare hardware dedicato"
+            },
+            "D": {
+              "en": "Using a large GPU instance type",
+              "es": "Usar un tipo de instancia GPU grande",
+              "it": "Utilizzare un tipo di istanza GPU grande"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Processing many independent video files in parallel distributes the work across multiple instances and takes advantage of elasticity and horizontal scaling. Relying on a single large instance or dedicated hardware does not scale as well and can waste capacity.",
+            "es": "Procesar muchos archivos de vídeo independientes en paralelo distribuye el trabajo entre varias instancias y aprovecha la elasticidad y el escalado horizontal. Depender de una única instancia grande o de hardware dedicado no escala tan bien y puede desperdiciar capacidad.",
+            "it": "Elaborare molti file video indipendenti in parallelo distribuisce il lavoro su più istanze e sfrutta elasticità e scalabilità orizzontale. Affidarsi a una singola istanza grande o a hardware dedicato non scala altrettanto bene e può sprecare capacità."
+          },
+          "referencia_url": "https://aws.amazon.com/solutions/case-studies/encoding/"
+        },
+        {
+          "id": "q45",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "For which auditing process does AWS have sole responsibility?",
+            "es": "¿De qué proceso de auditoría es AWS el único responsable?",
+            "it": "Per quale processo di audit AWS ha la sola responsabilità?"
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS IAM policies",
+              "es": "Políticas de AWS IAM",
+              "it": "Policy di AWS IAM"
+            },
+            "B": {
+              "en": "Physical security",
+              "es": "Seguridad física",
+              "it": "Sicurezza fisica"
+            },
+            "C": {
+              "en": "Amazon S3 bucket policies",
+              "es": "Políticas de bucket de Amazon S3",
+              "it": "Policy dei bucket Amazon S3"
+            },
+            "D": {
+              "en": "AWS CloudTrail Logs",
+              "es": "Registros de AWS CloudTrail",
+              "it": "Log di AWS CloudTrail"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "AWS has sole responsibility for auditing physical security, including access to data centers, hardware and environmental controls. IAM policies, S3 bucket policies and CloudTrail logs are configured and audited by the customer.",
+            "es": "AWS es el único responsable de auditar la seguridad física, incluido el acceso a los centros de datos, el hardware y los controles ambientales. Las políticas de IAM, las políticas de bucket de S3 y los registros de CloudTrail los configura y audita el cliente.",
+            "it": "AWS ha la sola responsabilità dell'audit della sicurezza fisica, inclusi accesso ai data center, hardware e controlli ambientali. Le policy IAM, le policy dei bucket S3 e i log di CloudTrail sono configurati e verificati dal cliente."
+          }
+        },
+        {
+          "id": "q46",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which feature of the AWS Cloud will support an international company's requirement for low latency to all of its customers?",
+            "es": "¿Qué característica de AWS Cloud respaldará el requisito de una empresa internacional de baja latencia para todos sus clientes?",
+            "it": "Quale funzionalità di AWS Cloud supporta l'esigenza di un'azienda internazionale di bassa latenza per tutti i suoi clienti?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Fault tolerance",
+              "es": "Tolerancia a fallos",
+              "it": "Tolleranza ai guasti"
+            },
+            "B": {
+              "en": "Global reach",
+              "es": "Alcance global",
+              "it": "Portata globale"
+            },
+            "C": {
+              "en": "Pay-as-you-go pricing",
+              "es": "Precios de pago por uso",
+              "it": "Prezzi pay-as-you-go"
+            },
+            "D": {
+              "en": "High availability",
+              "es": "Alta disponibilidad",
+              "it": "Alta disponibilità"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "AWS has a global infrastructure of Regions and edge locations, so an international company can deploy resources close to customers around the world and keep latency low. Fault tolerance and high availability address resilience, not geographic proximity.",
+            "es": "AWS dispone de una infraestructura global de regiones y ubicaciones de borde, por lo que una empresa internacional puede desplegar recursos cerca de clientes de todo el mundo y mantener baja la latencia. La tolerancia a fallos y la alta disponibilidad abordan la resiliencia, no la proximidad geográfica.",
+            "it": "AWS dispone di un'infrastruttura globale di regioni ed edge location, quindi un'azienda internazionale può distribuire risorse vicino ai clienti in tutto il mondo e mantenere bassa la latenza. Tolleranza ai guasti e alta disponibilità riguardano la resilienza, non la vicinanza geografica."
+          }
+        },
+        {
+          "id": "q47",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following is the customer's responsibility under the AWS shared responsibility model?",
+            "es": "¿Cuál de las siguientes es responsabilidad del cliente según el modelo de responsabilidad compartida de AWS?",
+            "it": "Quale delle seguenti è responsabilità del cliente secondo il modello di responsabilità condivisa AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Patching underlying infrastructure",
+              "es": "Aplicar parches a la infraestructura subyacente",
+              "it": "Applicare patch all'infrastruttura sottostante"
+            },
+            "B": {
+              "en": "Physical security",
+              "es": "Seguridad física",
+              "it": "Sicurezza fisica"
+            },
+            "C": {
+              "en": "Patching Amazon EC2 instances",
+              "es": "Aplicar parches a las instancias de Amazon EC2",
+              "it": "Applicare patch alle istanze Amazon EC2"
+            },
+            "D": {
+              "en": "Patching network infrastructure",
+              "es": "Aplicar parches a la infraestructura de red",
+              "it": "Applicare patch all'infrastruttura di rete"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "With Amazon EC2, the customer is responsible for the guest operating system, including security patches and updates. AWS is responsible for the physical security and for patching the underlying infrastructure and network.",
+            "es": "Con Amazon EC2, el cliente es responsable del sistema operativo invitado, incluidos los parches de seguridad y las actualizaciones. AWS es responsable de la seguridad física y de aplicar parches a la infraestructura y la red subyacentes.",
+            "it": "Con Amazon EC2, il cliente è responsabile del sistema operativo guest, incluse patch di sicurezza e aggiornamenti. AWS è responsabile della sicurezza fisica e dell'applicazione delle patch all'infrastruttura e alla rete sottostanti."
+          },
+          "referencia_url": "https://aws.amazon.com/compliance/shared-responsibility-model/"
+        },
+        {
+          "id": "q48",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "A customer is using multiple AWS accounts with separate billing. How can the customer take advantage of volume discounts with minimal impact to the AWS resources?",
+            "es": "Un cliente usa varias cuentas de AWS con facturación separada. ¿Cómo puede aprovechar los descuentos por volumen con un impacto mínimo en los recursos de AWS?",
+            "it": "Un cliente utilizza più account AWS con fatturazione separata. Come può sfruttare gli sconti volumetrici con un impatto minimo sulle risorse AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Create one global AWS account and move all AWS resources to that account.",
+              "es": "Crear una cuenta global de AWS y mover todos los recursos de AWS a esa cuenta.",
+              "it": "Creare un unico account AWS globale e spostare tutte le risorse AWS su quell'account."
+            },
+            "B": {
+              "en": "Sign up for three years of Reserved Instance pricing up front.",
+              "es": "Contratar tres años de precios de Reserved Instance por adelantado.",
+              "it": "Sottoscrivere tre anni di prezzi Reserved Instance in anticipo."
+            },
+            "C": {
+              "en": "Use the consolidated billing feature from AWS Organizations.",
+              "es": "Usar la función de facturación consolidada de AWS Organizations.",
+              "it": "Utilizzare la funzione di fatturazione consolidata di AWS Organizations."
+            },
+            "D": {
+              "en": "Sign up for the AWS Enterprise support plan to get volume discounts.",
+              "es": "Contratar el plan de soporte AWS Enterprise para obtener descuentos por volumen.",
+              "it": "Sottoscrivere il piano di supporto AWS Enterprise per ottenere sconti volumetrici."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS Organizations consolidated billing links multiple accounts under one management account, combining their usage for volume discounts without moving resources between accounts. Support plans do not provide volume discounts and migrating resources is disruptive.",
+            "es": "La facturación consolidada de AWS Organizations vincula varias cuentas bajo una cuenta de administración, combinando su uso para obtener descuentos por volumen sin mover recursos entre cuentas. Los planes de soporte no ofrecen descuentos por volumen y migrar recursos resulta disruptivo.",
+            "it": "La fatturazione consolidata di AWS Organizations collega più account sotto un unico account di gestione, combinando il loro utilizzo per ottenere sconti volumetrici senza spostare risorse tra account. I piani di supporto non offrono sconti volumetrici e migrare le risorse è invasivo."
+          },
+          "referencia_url": "https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/"
+        },
+        {
+          "id": "q49",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following are features of Amazon CloudWatch Logs? (Choose two.)",
+            "es": "¿Cuáles de las siguientes son características de Amazon CloudWatch Logs? (Elige dos).",
+            "it": "Quali delle seguenti sono funzionalità di Amazon CloudWatch Logs? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Summaries by Amazon Simple Notification Service (Amazon SNS)",
+              "es": "Resúmenes mediante Amazon Simple Notification Service (Amazon SNS)",
+              "it": "Riepiloghi tramite Amazon Simple Notification Service (Amazon SNS)"
+            },
+            "B": {
+              "en": "Free Amazon Elasticsearch Service analytics",
+              "es": "Analítica gratuita de Amazon Elasticsearch Service",
+              "it": "Analytics gratuiti di Amazon Elasticsearch Service"
+            },
+            "C": {
+              "en": "Provided at no charge",
+              "es": "Se proporciona sin costo",
+              "it": "Fornito senza costi"
+            },
+            "D": {
+              "en": "Real-time monitoring",
+              "es": "Monitoreo en tiempo real",
+              "it": "Monitoraggio in tempo reale"
+            },
+            "E": {
+              "en": "Configurable retention of log events",
+              "es": "Retención configurable de eventos de registro",
+              "it": "Conservazione configurabile degli eventi di log"
+            }
+          },
+          "respuesta_correcta": [
+            "D",
+            "E"
+          ],
+          "explicacion": {
+            "en": "CloudWatch Logs lets you monitor log data in real time and configure a retention period for each log group, after which events are deleted automatically. It is a paid service with a free tier, and analytics are provided by CloudWatch Logs Insights rather than a free Elasticsearch service.",
+            "es": "CloudWatch Logs permite monitorear los datos de registro en tiempo real y configurar un período de retención para cada grupo de registros, tras el cual los eventos se eliminan automáticamente. Es un servicio de pago con nivel gratuito, y la analítica la proporciona CloudWatch Logs Insights, no un servicio gratuito de Elasticsearch.",
+            "it": "CloudWatch Logs consente di monitorare i dati di log in tempo reale e di configurare un periodo di conservazione per ogni gruppo di log, trascorso il quale gli eventi vengono eliminati automaticamente. È un servizio a pagamento con un livello gratuito e le analisi sono fornite da CloudWatch Logs Insights, non da un servizio Elasticsearch gratuito."
+          }
+        },
+        {
+          "id": "q50",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following is an AWS managed Domain Name System (DNS) web service?",
+            "es": "¿Cuál de los siguientes es un servicio web de Sistema de Nombres de Dominio (DNS) gestionado por AWS?",
+            "it": "Quale dei seguenti è un servizio web Domain Name System (DNS) gestito da AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Route 53",
+              "es": "Amazon Route 53",
+              "it": "Amazon Route 53"
+            },
+            "B": {
+              "en": "Amazon Neptune",
+              "es": "Amazon Neptune",
+              "it": "Amazon Neptune"
+            },
+            "C": {
+              "en": "Amazon SageMaker",
+              "es": "Amazon SageMaker",
+              "it": "Amazon SageMaker"
+            },
+            "D": {
+              "en": "Amazon Lightsail",
+              "es": "Amazon Lightsail",
+              "it": "Amazon Lightsail"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Amazon Route 53 is a highly available and scalable managed DNS web service used for domain registration, routing and health checking. Neptune is a graph database, SageMaker is a machine learning platform and Lightsail offers simplified compute resources.",
+            "es": "Amazon Route 53 es un servicio web DNS gestionado, escalable y de alta disponibilidad que se usa para el registro de dominios, el enrutamiento y la comprobación de estado. Neptune es una base de datos de grafos, SageMaker es una plataforma de aprendizaje automático y Lightsail ofrece recursos de cómputo simplificados.",
+            "it": "Amazon Route 53 è un servizio web DNS gestito, scalabile e ad alta disponibilità utilizzato per registrazione di domini, routing e controllo dello stato di integrità. Neptune è un database a grafi, SageMaker è una piattaforma di machine learning e Lightsail offre risorse di calcolo semplificate."
+          },
+          "referencia_url": "https://aws.amazon.com/getting-started/tutorials/get-a-domain/"
+        },
+        {
+          "id": "q51",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "A customer is deploying a new application and needs to choose an AWS Region. Which of the following factors could influence the customer's decision? (Choose two.)",
+            "es": "Un cliente está desplegando una nueva aplicación y necesita elegir una región de AWS. ¿Cuáles de los siguientes factores podrían influir en la decisión del cliente? (Elige dos).",
+            "it": "Un cliente sta distribuendo una nuova applicazione e deve scegliere una regione AWS. Quali dei seguenti fattori potrebbero influenzare la decisione del cliente? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Reduced latency to users",
+              "es": "Menor latencia para los usuarios",
+              "it": "Latenza ridotta per gli utenti"
+            },
+            "B": {
+              "en": "The application's presentation in the local language",
+              "es": "La presentación de la aplicación en el idioma local",
+              "it": "La presentazione dell'applicazione nella lingua locale"
+            },
+            "C": {
+              "en": "Data sovereignty compliance",
+              "es": "Cumplimiento de la soberanía de los datos",
+              "it": "Conformità alla sovranità dei dati"
+            },
+            "D": {
+              "en": "Cooling costs in hotter climates",
+              "es": "Costos de refrigeración en climas más cálidos",
+              "it": "Costi di raffreddamento in climi più caldi"
+            },
+            "E": {
+              "en": "Proximity to the customer's office for on-site visits",
+              "es": "Proximidad a la oficina del cliente para visitas presenciales",
+              "it": "Vicinanza all'ufficio del cliente per visite in loco"
+            }
+          },
+          "respuesta_correcta": [
+            "A",
+            "C"
+          ],
+          "explicacion": {
+            "en": "Choosing a Region close to users reduces latency, and some organizations must keep data within a specific country or jurisdiction to meet data sovereignty and compliance requirements. Language presentation, cooling costs and office proximity are not primary Region selection factors.",
+            "es": "Elegir una región cercana a los usuarios reduce la latencia, y algunas organizaciones deben mantener los datos dentro de un país o jurisdicción concreta para cumplir requisitos de soberanía de datos y normativos. El idioma de presentación, los costos de refrigeración y la proximidad a la oficina no son factores principales de selección de región.",
+            "it": "Scegliere una regione vicina agli utenti riduce la latenza e alcune organizzazioni devono mantenere i dati all'interno di uno specifico paese o giurisdizione per rispettare requisiti di sovranità dei dati e conformità. Lingua di presentazione, costi di raffreddamento e vicinanza all'ufficio non sono fattori primari nella scelta della regione."
+          }
+        },
+        {
+          "id": "q52",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which storage service can be used as a low-cost option for hosting static websites?",
+            "es": "¿Qué servicio de almacenamiento puede usarse como opción de bajo costo para alojar sitios web estáticos?",
+            "it": "Quale servizio di archiviazione può essere utilizzato come opzione a basso costo per ospitare siti web statici?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Glacier",
+              "es": "Amazon Glacier",
+              "it": "Amazon Glacier"
+            },
+            "B": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            },
+            "C": {
+              "en": "Amazon Elastic File System (Amazon EFS)",
+              "es": "Amazon Elastic File System (Amazon EFS)",
+              "it": "Amazon Elastic File System (Amazon EFS)"
+            },
+            "D": {
+              "en": "Amazon Simple Storage Service (Amazon S3)",
+              "es": "Amazon Simple Storage Service (Amazon S3)",
+              "it": "Amazon Simple Storage Service (Amazon S3)"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 static website hosting serves HTML, CSS, JavaScript and other static assets directly from a bucket at low cost. Glacier is archival storage, DynamoDB is a database and EFS is a shared file system.",
+            "es": "El alojamiento de sitios web estáticos de Amazon S3 sirve HTML, CSS, JavaScript y otros recursos estáticos directamente desde un bucket a bajo costo. Glacier es almacenamiento de archivo, DynamoDB es una base de datos y EFS es un sistema de archivos compartido.",
+            "it": "L'hosting di siti web statici di Amazon S3 serve HTML, CSS, JavaScript e altre risorse statiche direttamente da un bucket a basso costo. Glacier è archiviazione a lungo termine, DynamoDB è un database ed EFS è un file system condiviso."
+          },
+          "referencia_url": "https://aws.amazon.com/getting-started/projects/host-static-website/"
+        },
+        {
+          "id": "q53",
+          "tipo": "single",
+          "dominio": {
+            "en": "Billing and pricing",
+            "es": "Facturación y precios",
+            "it": "Fatturazione e prezzi"
+          },
+          "enunciado": {
+            "en": "Which Amazon EC2 instance pricing model can provide discounts of up to 90%?",
+            "es": "¿Qué modelo de precios de instancias de Amazon EC2 puede ofrecer descuentos de hasta el 90 %?",
+            "it": "Quale modello di prezzo delle istanze Amazon EC2 può offrire sconti fino al 90%?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Reserved Instances",
+              "es": "Reserved Instances",
+              "it": "Reserved Instances"
+            },
+            "B": {
+              "en": "On-Demand",
+              "es": "On-Demand",
+              "it": "On-Demand"
+            },
+            "C": {
+              "en": "Dedicated Hosts",
+              "es": "Dedicated Hosts",
+              "it": "Dedicated Hosts"
+            },
+            "D": {
+              "en": "Spot Instances",
+              "es": "Spot Instances",
+              "it": "Spot Instances"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Spot Instances use spare Amazon EC2 capacity and can offer discounts of up to 90% compared with On-Demand prices, although they can be interrupted when capacity is reclaimed. Reserved Instances offer smaller savings and Dedicated Hosts are priced for dedicated physical servers.",
+            "es": "Las Spot Instances usan capacidad sobrante de Amazon EC2 y pueden ofrecer descuentos de hasta el 90 % frente a los precios On-Demand, aunque pueden interrumpirse cuando se recupera la capacidad. Las Reserved Instances ofrecen ahorros menores y los Dedicated Hosts se facturan como servidores físicos dedicados.",
+            "it": "Le Spot Instance utilizzano capacità Amazon EC2 inutilizzata e possono offrire sconti fino al 90% rispetto ai prezzi On-Demand, anche se possono essere interrotte quando la capacità viene recuperata. Le Reserved Instance offrono risparmi inferiori e i Dedicated Host sono tariffati come server fisici dedicati."
+          },
+          "referencia_url": "https://aws.amazon.com/ec2/spot/"
+        },
+        {
+          "id": "q54",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "What is the AWS customer responsible for according to the AWS shared responsibility model?",
+            "es": "¿De qué es responsable el cliente de AWS según el modelo de responsabilidad compartida de AWS?",
+            "it": "Di cosa è responsabile il cliente AWS secondo il modello di responsabilità condivisa AWS?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Physical access controls",
+              "es": "Controles de acceso físico",
+              "it": "Controlli di accesso fisico"
+            },
+            "B": {
+              "en": "Data encryption",
+              "es": "Cifrado de datos",
+              "it": "Crittografia dei dati"
+            },
+            "C": {
+              "en": "Secure disposal of storage devices",
+              "es": "Eliminación segura de dispositivos de almacenamiento",
+              "it": "Smaltimento sicuro dei dispositivi di archiviazione"
+            },
+            "D": {
+              "en": "Environmental risk management",
+              "es": "Gestión de riesgos ambientales",
+              "it": "Gestione dei rischi ambientali"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "The customer is responsible for security in the cloud, including encrypting data at rest and in transit and managing encryption keys. Physical access controls, secure disposal of storage devices and environmental risk management are AWS responsibilities.",
+            "es": "El cliente es responsable de la seguridad en la nube, lo que incluye cifrar los datos en reposo y en tránsito y gestionar las claves de cifrado. Los controles de acceso físico, la eliminación segura de dispositivos de almacenamiento y la gestión de riesgos ambientales son responsabilidades de AWS.",
+            "it": "Il cliente è responsabile della sicurezza nel cloud, inclusa la crittografia dei dati a riposo e in transito e la gestione delle chiavi di crittografia. Controlli di accesso fisico, smaltimento sicuro dei dispositivi di archiviazione e gestione dei rischi ambientali sono responsabilità di AWS."
+          }
+        },
+        {
+          "id": "q55",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following AWS Cloud services can be used to run a customer-managed relational database?",
+            "es": "¿Cuál de los siguientes servicios de AWS Cloud puede usarse para ejecutar una base de datos relacional gestionada por el cliente?",
+            "it": "Quale dei seguenti servizi AWS Cloud può essere utilizzato per eseguire un database relazionale gestito dal cliente?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon EC2",
+              "es": "Amazon EC2",
+              "it": "Amazon EC2"
+            },
+            "B": {
+              "en": "Amazon Route 53",
+              "es": "Amazon Route 53",
+              "it": "Amazon Route 53"
+            },
+            "C": {
+              "en": "Amazon ElastiCache",
+              "es": "Amazon ElastiCache",
+              "it": "Amazon ElastiCache"
+            },
+            "D": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            }
+          },
+          "respuesta_correcta": [
+            "A"
+          ],
+          "explicacion": {
+            "en": "Amazon EC2 lets you install and manage your own relational database engine on a virtual server, giving you full control over configuration and patching. Route 53 is DNS, ElastiCache is an in-memory cache and DynamoDB is a managed NoSQL database.",
+            "es": "Amazon EC2 permite instalar y gestionar tu propio motor de base de datos relacional en un servidor virtual, con control total sobre la configuración y los parches. Route 53 es DNS, ElastiCache es una caché en memoria y DynamoDB es una base de datos NoSQL gestionada.",
+            "it": "Amazon EC2 consente di installare e gestire il proprio motore di database relazionale su un server virtuale, con pieno controllo su configurazione e patch. Route 53 è DNS, ElastiCache è una cache in memoria e DynamoDB è un database NoSQL gestito."
+          }
+        },
+        {
+          "id": "q56",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "A company is looking for a scalable data warehouse solution. Which of the following AWS solutions would meet the company's needs?",
+            "es": "Una empresa busca una solución de almacén de datos escalable. ¿Cuál de las siguientes soluciones de AWS satisfaría las necesidades de la empresa?",
+            "it": "Un'azienda cerca una soluzione di data warehouse scalabile. Quale delle seguenti soluzioni AWS soddisferebbe le esigenze dell'azienda?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Simple Storage Service (Amazon S3)",
+              "es": "Amazon Simple Storage Service (Amazon S3)",
+              "it": "Amazon Simple Storage Service (Amazon S3)"
+            },
+            "B": {
+              "en": "Amazon DynamoDB",
+              "es": "Amazon DynamoDB",
+              "it": "Amazon DynamoDB"
+            },
+            "C": {
+              "en": "Amazon Kinesis",
+              "es": "Amazon Kinesis",
+              "it": "Amazon Kinesis"
+            },
+            "D": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Amazon Redshift is a fully managed, petabyte-scale data warehouse optimised for analytical queries. S3 is object storage, DynamoDB is a NoSQL database and Kinesis is for streaming data.",
+            "es": "Amazon Redshift es un almacén de datos totalmente gestionado a escala de petabytes optimizado para consultas analíticas. S3 es almacenamiento de objetos, DynamoDB es una base de datos NoSQL y Kinesis es para datos en streaming.",
+            "it": "Amazon Redshift è un data warehouse completamente gestito su scala petabyte ottimizzato per query analitiche. S3 è archiviazione di oggetti, DynamoDB è un database NoSQL e Kinesis serve per i dati in streaming."
+          },
+          "referencia_url": "https://aws.amazon.com/redshift/"
+        },
+        {
+          "id": "q57",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which statement best describes Elastic Load Balancing?",
+            "es": "¿Qué afirmación describe mejor Elastic Load Balancing?",
+            "it": "Quale affermazione descrive meglio Elastic Load Balancing?"
+          },
+          "opciones": {
+            "A": {
+              "en": "It translates a domain name into an IP address using DNS.",
+              "es": "Traduce un nombre de dominio en una dirección IP mediante DNS.",
+              "it": "Traduce un nome di dominio in un indirizzo IP tramite DNS."
+            },
+            "B": {
+              "en": "It distributes incoming application traffic across one or more Amazon EC2 instances.",
+              "es": "Distribuye el tráfico de aplicaciones entrante entre una o más instancias de Amazon EC2.",
+              "it": "Distribuisce il traffico applicativo in ingresso su una o più istanze Amazon EC2."
+            },
+            "C": {
+              "en": "It collects metrics on connected Amazon EC2 instances.",
+              "es": "Recopila métricas de las instancias de Amazon EC2 conectadas.",
+              "it": "Raccoglie metriche sulle istanze Amazon EC2 collegate."
+            },
+            "D": {
+              "en": "It automatically adjusts the number of Amazon EC2 instances to support incoming traffic.",
+              "es": "Ajusta automáticamente el número de instancias de Amazon EC2 para soportar el tráfico entrante.",
+              "it": "Regola automaticamente il numero di istanze Amazon EC2 per supportare il traffico in ingresso."
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "Elastic Load Balancing distributes incoming application traffic across multiple targets, such as EC2 instances, to improve availability and fault tolerance. DNS resolution is Route 53, metrics are CloudWatch and automatic instance adjustment is Auto Scaling.",
+            "es": "Elastic Load Balancing distribuye el tráfico de aplicaciones entrante entre varios destinos, como instancias EC2, para mejorar la disponibilidad y la tolerancia a fallos. La resolución DNS es Route 53, las métricas son CloudWatch y el ajuste automático de instancias es Auto Scaling.",
+            "it": "Elastic Load Balancing distribuisce il traffico applicativo in ingresso su più destinazioni, come istanze EC2, per migliorare disponibilità e tolleranza ai guasti. La risoluzione DNS è Route 53, le metriche sono CloudWatch e la regolazione automatica delle istanze è Auto Scaling."
+          },
+          "referencia_url": "https://aws.amazon.com/elasticloadbalancing/"
+        },
+        {
+          "id": "q58",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Which of the following are valid ways for a customer to interact with AWS services? (Choose two.)",
+            "es": "¿Cuáles de las siguientes son formas válidas para que un cliente interactúe con los servicios de AWS? (Elige dos).",
+            "it": "Quali delle seguenti sono modalità valide per consentire a un cliente di interagire con i servizi AWS? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Command line interface",
+              "es": "Interfaz de línea de comandos",
+              "it": "Interfaccia a riga di comando"
+            },
+            "B": {
+              "en": "On-premises",
+              "es": "Local",
+              "it": "On-premise"
+            },
+            "C": {
+              "en": "Software Development Kits",
+              "es": "Kits de desarrollo de software",
+              "it": "Software Development Kit"
+            },
+            "D": {
+              "en": "Software-as-a-service",
+              "es": "Software como servicio",
+              "it": "Software-as-a-service"
+            },
+            "E": {
+              "en": "Hybrid",
+              "es": "Híbrido",
+              "it": "Ibrido"
+            }
+          },
+          "respuesta_correcta": [
+            "A",
+            "C"
+          ],
+          "explicacion": {
+            "en": "Customers can interact with AWS services programmatically through the AWS Command Line Interface (AWS CLI) and the AWS Software Development Kits (SDKs), as well as through the Management Console and APIs. On-premises, SaaS and hybrid describe deployment models, not interaction methods.",
+            "es": "Los clientes pueden interactuar con los servicios de AWS mediante programación a través de la AWS Command Line Interface (AWS CLI) y los AWS Software Development Kits (SDK), además de la consola de administración y las API. Local, SaaS e híbrido describen modelos de despliegue, no métodos de interacción.",
+            "it": "I clienti possono interagire con i servizi AWS a livello di programmazione tramite AWS Command Line Interface (AWS CLI) e AWS Software Development Kit (SDK), oltre che tramite la console di gestione e le API. On-premise, SaaS e ibrido descrivono modelli di distribuzione, non metodi di interazione."
+          }
+        },
+        {
+          "id": "q59",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "The AWS Cloud's multiple Regions are an example of:",
+            "es": "Las múltiples regiones de AWS Cloud son un ejemplo de:",
+            "it": "Le numerose regioni di AWS Cloud sono un esempio di:"
+          },
+          "opciones": {
+            "A": {
+              "en": "agility.",
+              "es": "agilidad.",
+              "it": "agilità."
+            },
+            "B": {
+              "en": "global infrastructure.",
+              "es": "infraestructura global.",
+              "it": "infrastruttura globale."
+            },
+            "C": {
+              "en": "elasticity.",
+              "es": "elasticidad.",
+              "it": "elasticità."
+            },
+            "D": {
+              "en": "pay-as-you-go pricing.",
+              "es": "precios de pago por uso.",
+              "it": "prezzi pay-as-you-go."
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "The AWS Global Infrastructure is made up of Regions, Availability Zones and edge locations distributed around the world. Agility, elasticity and pay-as-you-go pricing are cloud benefits, but they do not describe the geographic footprint of multiple Regions.",
+            "es": "La infraestructura global de AWS está formada por regiones, zonas de disponibilidad y ubicaciones de borde distribuidas por todo el mundo. La agilidad, la elasticidad y los precios de pago por uso son beneficios de la nube, pero no describen la presencia geográfica de múltiples regiones.",
+            "it": "L'infrastruttura globale AWS è composta da regioni, zone di disponibilità ed edge location distribuite in tutto il mondo. Agilità, elasticità e prezzi pay-as-you-go sono vantaggi del cloud, ma non descrivono la presenza geografica di più regioni."
+          }
+        },
+        {
+          "id": "q60",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which of the following AWS services can be used to serve large amounts of online video content with the lowest possible latency? (Choose two.)",
+            "es": "¿Cuáles de los siguientes servicios de AWS pueden usarse para servir grandes cantidades de contenido de vídeo en línea con la menor latencia posible? (Elige dos).",
+            "it": "Quali dei seguenti servizi AWS possono essere utilizzati per distribuire grandi quantità di contenuti video online con la latenza più bassa possibile? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "AWS Storage Gateway",
+              "es": "AWS Storage Gateway",
+              "it": "AWS Storage Gateway"
+            },
+            "B": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            },
+            "C": {
+              "en": "Amazon Elastic File System (EFS)",
+              "es": "Amazon Elastic File System (EFS)",
+              "it": "Amazon Elastic File System (EFS)"
+            },
+            "D": {
+              "en": "Amazon Glacier",
+              "es": "Amazon Glacier",
+              "it": "Amazon Glacier"
+            },
+            "E": {
+              "en": "Amazon CloudFront",
+              "es": "Amazon CloudFront",
+              "it": "Amazon CloudFront"
+            }
+          },
+          "respuesta_correcta": [
+            "B",
+            "E"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 stores the video content durably, and Amazon CloudFront caches it at edge locations close to viewers to deliver it with the lowest possible latency. Storage Gateway, EFS and Glacier are not content delivery services.",
+            "es": "Amazon S3 almacena el contenido de vídeo de forma duradera y Amazon CloudFront lo almacena en caché en ubicaciones de borde cercanas a los espectadores para entregarlo con la menor latencia posible. Storage Gateway, EFS y Glacier no son servicios de entrega de contenido.",
+            "it": "Amazon S3 archivia i contenuti video in modo durevole e Amazon CloudFront li memorizza nella cache presso edge location vicine agli spettatori per distribuirli con la latenza più bassa possibile. Storage Gateway, EFS e Glacier non sono servizi di distribuzione dei contenuti."
+          },
+          "referencia_url": "https://aws.amazon.com/cloudfront/"
+        },
+        {
+          "id": "q61",
+          "tipo": "single",
+          "dominio": {
+            "en": "Cloud concepts",
+            "es": "Conceptos cloud",
+            "it": "Concetti cloud"
+          },
+          "enunciado": {
+            "en": "Web servers running on Amazon EC2 access a legacy application running in a corporate data center. What term would describe this model?",
+            "es": "Servidores web que se ejecutan en Amazon EC2 acceden a una aplicación heredada que se ejecuta en un centro de datos corporativo. ¿Qué término describiría este modelo?",
+            "it": "Server web in esecuzione su Amazon EC2 accedono a un'applicazione legacy in esecuzione in un data center aziendale. Quale termine descriverebbe questo modello?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Cloud-native",
+              "es": "Nativo de la nube",
+              "it": "Cloud-native"
+            },
+            "B": {
+              "en": "Partner network",
+              "es": "Red de socios",
+              "it": "Rete di partner"
+            },
+            "C": {
+              "en": "Hybrid architecture",
+              "es": "Arquitectura híbrida",
+              "it": "Architettura ibrida"
+            },
+            "D": {
+              "en": "Infrastructure as a service",
+              "es": "Infraestructura como servicio",
+              "it": "Infrastructure as a service"
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "A hybrid architecture combines resources running in the AWS Cloud with resources in an on-premises environment. In this case, the EC2 web servers in AWS integrate with a legacy application that remains in the corporate data center.",
+            "es": "Una arquitectura híbrida combina recursos que se ejecutan en AWS Cloud con recursos de un entorno local. En este caso, los servidores web EC2 en AWS se integran con una aplicación heredada que permanece en el centro de datos corporativo.",
+            "it": "Un'architettura ibrida combina risorse in esecuzione in AWS Cloud con risorse in un ambiente on-premise. In questo caso, i server web EC2 su AWS si integrano con un'applicazione legacy che rimane nel data center aziendale."
+          },
+          "referencia_url": "https://aws.amazon.com/enterprise/hybrid/"
+        },
+        {
+          "id": "q62",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "What is the benefit of using AWS managed services, such as Amazon ElastiCache and Amazon Relational Database Service (Amazon RDS)?",
+            "es": "¿Cuál es el beneficio de usar servicios gestionados de AWS, como Amazon ElastiCache y Amazon Relational Database Service (Amazon RDS)?",
+            "it": "Qual è il vantaggio di utilizzare servizi gestiti AWS, come Amazon ElastiCache e Amazon Relational Database Service (Amazon RDS)?"
+          },
+          "opciones": {
+            "A": {
+              "en": "They require the customer to monitor and replace failing instances.",
+              "es": "Requieren que el cliente monitoree y reemplace las instancias que fallan.",
+              "it": "Richiedono al cliente di monitorare e sostituire le istanze guaste."
+            },
+            "B": {
+              "en": "They have better performance than customer-managed services.",
+              "es": "Tienen mejor rendimiento que los servicios gestionados por el cliente.",
+              "it": "Hanno prestazioni migliori dei servizi gestiti dal cliente."
+            },
+            "C": {
+              "en": "They simplify patching and updating underlying OSs.",
+              "es": "Simplifican la aplicación de parches y la actualización de los sistemas operativos subyacentes.",
+              "it": "Semplificano l'applicazione delle patch e l'aggiornamento dei sistemi operativi sottostanti."
+            },
+            "D": {
+              "en": "They do not require the customer to optimize instance type or size selections.",
+              "es": "No requieren que el cliente optimice la selección del tipo o tamaño de instancia.",
+              "it": "Non richiedono al cliente di ottimizzare la scelta del tipo o della dimensione dell'istanza."
+            }
+          },
+          "respuesta_correcta": [
+            "C"
+          ],
+          "explicacion": {
+            "en": "Managed services take care of much of the operational work, including patching and updating the underlying operating system and database engine, so the customer can focus on the application and data. The customer still selects instance types and sizes and is responsible for schema and query optimization.",
+            "es": "Los servicios gestionados se encargan de gran parte del trabajo operativo, incluida la aplicación de parches y la actualización del sistema operativo subyacente y del motor de base de datos, de modo que el cliente puede centrarse en la aplicación y los datos. El cliente sigue eligiendo tipos y tamaños de instancia y es responsable de optimizar el esquema y las consultas.",
+            "it": "I servizi gestiti si occupano di gran parte del lavoro operativo, incluse patch e aggiornamenti del sistema operativo sottostante e del motore di database, così il cliente può concentrarsi su applicazione e dati. Il cliente sceglie comunque tipi e dimensioni delle istanze ed è responsabile dell'ottimizzazione di schema e query."
+          }
+        },
+        {
+          "id": "q63",
+          "tipo": "single",
+          "dominio": {
+            "en": "Technology",
+            "es": "Tecnología",
+            "it": "Tecnologia"
+          },
+          "enunciado": {
+            "en": "Which service provides a virtually unlimited amount of online highly durable object storage?",
+            "es": "¿Qué servicio proporciona una cantidad prácticamente ilimitada de almacenamiento de objetos en línea altamente duradero?",
+            "it": "Quale servizio fornisce una quantità praticamente illimitata di archiviazione di oggetti online altamente durevole?"
+          },
+          "opciones": {
+            "A": {
+              "en": "Amazon Redshift",
+              "es": "Amazon Redshift",
+              "it": "Amazon Redshift"
+            },
+            "B": {
+              "en": "Amazon Elastic File System (Amazon EFS)",
+              "es": "Amazon Elastic File System (Amazon EFS)",
+              "it": "Amazon Elastic File System (Amazon EFS)"
+            },
+            "C": {
+              "en": "Amazon Elastic Container Service (Amazon ECS)",
+              "es": "Amazon Elastic Container Service (Amazon ECS)",
+              "it": "Amazon Elastic Container Service (Amazon ECS)"
+            },
+            "D": {
+              "en": "Amazon S3",
+              "es": "Amazon S3",
+              "it": "Amazon S3"
+            }
+          },
+          "respuesta_correcta": [
+            "D"
+          ],
+          "explicacion": {
+            "en": "Amazon S3 is highly durable object storage with virtually unlimited capacity. Redshift is a data warehouse, EFS is a shared file system and ECS is a container orchestration service.",
+            "es": "Amazon S3 es almacenamiento de objetos altamente duradero con capacidad prácticamente ilimitada. Redshift es un almacén de datos, EFS es un sistema de archivos compartido y ECS es un servicio de orquestación de contenedores.",
+            "it": "Amazon S3 è archiviazione di oggetti altamente durevole con capacità praticamente illimitata. Redshift è un data warehouse, EFS è un file system condiviso ed ECS è un servizio di orchestrazione di container."
+          },
+          "referencia_url": "https://aws.amazon.com/what-is-cloud-object-storage/"
+        },
+        {
+          "id": "q64",
+          "tipo": "single",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following Identity and Access Management (IAM) entities is associated with an access key ID and secret access key when using AWS Command Line Interface (AWS CLI)?",
+            "es": "¿Cuál de las siguientes entidades de Identity and Access Management (IAM) se asocia con un ID de clave de acceso y una clave de acceso secreta al usar AWS Command Line Interface (AWS CLI)?",
+            "it": "Quale delle seguenti entità di Identity and Access Management (IAM) è associata a un access key ID e a una secret access key quando si utilizza AWS Command Line Interface (AWS CLI)?"
+          },
+          "opciones": {
+            "A": {
+              "en": "IAM group",
+              "es": "Grupo de IAM",
+              "it": "Gruppo IAM"
+            },
+            "B": {
+              "en": "IAM user",
+              "es": "Usuario de IAM",
+              "it": "Utente IAM"
+            },
+            "C": {
+              "en": "IAM role",
+              "es": "Rol de IAM",
+              "it": "Ruolo IAM"
+            },
+            "D": {
+              "en": "IAM policy",
+              "es": "Política de IAM",
+              "it": "Policy IAM"
+            }
+          },
+          "respuesta_correcta": [
+            "B"
+          ],
+          "explicacion": {
+            "en": "An IAM user can have long-term credentials consisting of an access key ID and a secret access key, which are used to sign AWS CLI requests. IAM groups are collections of users, roles provide temporary credentials and policies define permissions.",
+            "es": "Un usuario de IAM puede tener credenciales a largo plazo formadas por un ID de clave de acceso y una clave de acceso secreta, que se usan para firmar las solicitudes de la AWS CLI. Los grupos de IAM son colecciones de usuarios, los roles proporcionan credenciales temporales y las políticas definen permisos.",
+            "it": "Un utente IAM può disporre di credenziali a lungo termine composte da un access key ID e da una secret access key, usate per firmare le richieste AWS CLI. I gruppi IAM sono raccolte di utenti, i ruoli forniscono credenziali temporanee e le policy definiscono i permessi."
+          },
+          "referencia_url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html"
+        },
+        {
+          "id": "q65",
+          "tipo": "multi",
+          "dominio": {
+            "en": "Security and compliance",
+            "es": "Seguridad y cumplimiento",
+            "it": "Sicurezza e conformità"
+          },
+          "enunciado": {
+            "en": "Which of the following security-related services does AWS offer? (Choose two.)",
+            "es": "¿Cuáles de los siguientes servicios relacionados con la seguridad ofrece AWS? (Elige dos).",
+            "it": "Quali dei seguenti servizi relativi alla sicurezza offre AWS? (Scegli due)."
+          },
+          "opciones": {
+            "A": {
+              "en": "Multi-factor authentication physical tokens",
+              "es": "Tokens físicos de autenticación multifactor",
+              "it": "Token fisici di autenticazione a più fattori"
+            },
+            "B": {
+              "en": "AWS Trusted Advisor security checks",
+              "es": "Comprobaciones de seguridad de AWS Trusted Advisor",
+              "it": "Controlli di sicurezza di AWS Trusted Advisor"
+            },
+            "C": {
+              "en": "Data encryption",
+              "es": "Cifrado de datos",
+              "it": "Crittografia dei dati"
+            },
+            "D": {
+              "en": "Automated penetration testing",
+              "es": "Pruebas de penetración automatizadas",
+              "it": "Test di penetrazione automatizzati"
+            },
+            "E": {
+              "en": "Amazon S3 copyrighted content detection",
+              "es": "Detección de contenido con derechos de autor en Amazon S3",
+              "it": "Rilevamento di contenuti protetti da copyright in Amazon S3"
+            }
+          },
+          "respuesta_correcta": [
+            "B",
+            "C"
+          ],
+          "explicacion": {
+            "en": "AWS offers services and features such as AWS Trusted Advisor security checks and data encryption through KMS, S3, EBS and other services. AWS does not provide physical MFA tokens, automated penetration testing as a standard service, or copyright detection in S3.",
+            "es": "AWS ofrece servicios y características como las comprobaciones de seguridad de AWS Trusted Advisor y el cifrado de datos mediante KMS, S3, EBS y otros servicios. AWS no proporciona tokens físicos de MFA, ni pruebas de penetración automatizadas como servicio estándar, ni detección de derechos de autor en S3.",
+            "it": "AWS offre servizi e funzionalità come i controlli di sicurezza di AWS Trusted Advisor e la crittografia dei dati tramite KMS, S3, EBS e altri servizi. AWS non fornisce token fisici MFA, test di penetrazione automatizzati come servizio standard, né rilevamento di copyright in S3."
+          },
+          "referencia_url": "https://aws.amazon.com/security/"
+        }
+      ]
+    }
+  }
+}

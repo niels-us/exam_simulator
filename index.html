@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#13131A">
+  <meta name="description" content="CloudPrep AWS — interactive practice exams for the AWS Certified Cloud Practitioner (CLF-C01) certification.">
+  <title>CloudPrep AWS — Certification practice exams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fira+Code:wght@500;600&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="assets/css/app.css" rel="stylesheet">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased">
+  <div id="app" class="min-h-screen max-w-md mx-auto bg-dark-surface flex flex-col">
+    <header class="sticky top-0 z-20 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-card-pad flex items-center justify-between gap-gutter-xs">
+      <div class="flex items-center gap-gutter-xs">
+        <div class="w-8 h-8 rounded bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cloud_done</span>
+        </div>
+        <div>
+          <h1 class="font-headline text-title-lg text-dark-on-surface leading-tight">CloudPrep AWS</h1>
+          <p class="font-body text-label-md text-dark-on-surface-variant">Certification practice exams</p>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-md" aria-busy="true">
+      <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-title-lg text-dark-primary animate-spin" aria-hidden="true">progress_activity</span>
+        <p class="font-body text-body-sm text-dark-on-surface-variant">Loading exams…</p>
+      </div>
+    </main>
+  </div>
+  <noscript>
+    <div style="max-width: 28rem; margin: 2rem auto; padding: 1rem; border: 1px solid #464553; border-radius: 8px; color: #E4E1EB; font-family: sans-serif; background: #1B1B22;">
+      CloudPrep AWS needs JavaScript to load the questions and save your progress.
+    </div>
+  </noscript>
+</body>
+</html>

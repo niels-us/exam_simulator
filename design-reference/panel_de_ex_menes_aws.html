@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Exámenes AWS — CloudPrep</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'on-accent': '#2A2A2A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#3730A3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E2DFFF',
+        'light-on-primary-container': '#1F108E',
+        'light-secondary': '#5B5A86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EAE8FB',
+        'light-on-secondary-container': '#2D2C55',
+        'light-tertiary': '#B45309',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FEF3C7',
+        'light-on-tertiary-container': '#78350F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCFCFD',
+        'light-on-background': '#1B1B22',
+        'light-surface': '#FCFCFD',
+        'light-surface-dim': '#E4E1EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F5FA',
+        'light-surface-container': '#F0EFF6',
+        'light-surface-container-high': '#EAE8F2',
+        'light-surface-container-highest': '#E4E1EB',
+        'light-on-surface': '#1B1B22',
+        'light-surface-variant': '#E4E0F1',
+        'light-on-surface-variant': '#464553',
+        'light-outline': '#777584',
+        'light-outline-variant': '#D4D2E0',
+        'light-inverse-surface': '#303037',
+        'light-inverse-on-surface': '#F3EFF9',
+        'light-inverse-primary': '#C3C0FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#231691',
+        'dark-primary-container': '#3730A3',
+        'dark-on-primary-container': '#E2DFFF',
+        'dark-secondary': '#C4C1F5',
+        'dark-on-secondary': '#2D2C55',
+        'dark-secondary-container': '#43426D',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#683600',
+        'dark-on-tertiary-container': '#FFDCC3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13131A',
+        'dark-on-background': '#E4E1EB',
+        'dark-surface': '#13131A',
+        'dark-surface-dim': '#13131A',
+        'dark-surface-bright': '#393840',
+        'dark-surface-container-lowest': '#0E0D14',
+        'dark-surface-container-low': '#1B1B22',
+        'dark-surface-container': '#1F1F26',
+        'dark-surface-container-high': '#2A2931',
+        'dark-surface-container-highest': '#35343C',
+        'dark-on-surface': '#E4E1EB',
+        'dark-surface-variant': '#464553',
+        'dark-on-surface-variant': '#C8C4D5',
+        'dark-outline': '#918F9E',
+        'dark-outline-variant': '#464553',
+        'dark-inverse-surface': '#E4E1EB',
+        'dark-inverse-on-surface': '#303037',
+        'dark-inverse-primary': '#544FC0',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-2xs': '4px',
+        'gutter-xs': '8px',
+        'card-pad': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'code': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'code-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '140ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fira+Code:wght@500;600&amp;family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-dark-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- App Header -->
+    <header class="sticky top-0 z-20 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-card-pad flex items-center justify-between gap-gutter-xs">
+      <div class="flex items-center gap-gutter-xs">
+        <div class="w-8 h-8 rounded bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cloud_done</span>
+        </div>
+        <div>
+          <h1 class="font-headline text-title-lg text-dark-on-surface leading-tight" data-design-text-token="title-lg">CloudPrep AWS</h1>
+          <p class="font-body text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Simulacros de certificación</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-code text-code-sm tabular-nums" data-design-text-token="code-sm">81% prom.</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Quick-Resume Hero Card -->
+      <section aria-labelledby="resume-heading">
+        <h2 id="resume-heading" class="sr-only">Examen en curso</h2>
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-dark-surface-container-low border border-dark-primary rounded-md p-card-pad flex flex-col gap-gutter-xs">
+          <header class="flex items-start justify-between gap-gutter-xs">
+            <div class="min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="font-code text-code-sm text-dark-primary" data-design-text-token="code-sm">CLF-C02 · EXAMEN 1</span>
+                <span class="inline-block w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+              </div>
+              <h3 class="font-headline text-title-lg text-dark-on-surface text-balance" data-design-text-token="title-lg">AWS Cloud Practitioner</h3>
+            </div>
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-label text-label-md tabular-nums shrink-0">
+              <span data-design-text-token="label-md">32/50</span>
+            </span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-2xs">
+            <div class="w-full h-1.5 bg-dark-surface-container-high rounded-full overflow-hidden" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso del examen 1">
+              <div class="h-full bg-dark-primary rounded-full w-2/3"></div>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">64% completado · Modo estudio (respuesta al instante)</p>
+          </div>
+
+          <footer class="flex items-center gap-gutter-xs pt-gutter-2xs">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-xs bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg">Continuar examen</span>
+            </button>
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">Notas</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Certification Track Tabs & Exam List -->
+      <section aria-labelledby="exams-heading" class="flex flex-col gap-gutter-xs">
+        <div class="flex items-baseline justify-between gap-gutter-xs">
+          <h2 id="exams-heading" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Exámenes disponibles</h2>
+          <span class="font-body text-label-md text-dark-on-surface-variant tabular-nums" id="track-summary" data-design-text-token="label-md">5 simulacros</span>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-xs">
+          <div role="tablist" aria-label="Certificaciones AWS" class="flex items-center gap-gutter-xs border-b border-dark-outline-variant pb-gutter-xs overflow-x-auto">
+            <button role="tab" id="tab-clf" aria-selected="true" aria-controls="panel-clf" tabindex="0" data-track="CLF-C02" data-summary="5 simulacros" class="track-tab px-card-pad py-gutter-2xs rounded-sm bg-dark-primary text-dark-on-primary font-code text-code-sm transition-colors duration-state-change ease-state-change shrink-0">
+              <span data-design-text-token="code-sm">CLF-C02</span>
+            </button>
+            <button role="tab" id="tab-saa" aria-selected="false" aria-controls="panel-saa" tabindex="-1" data-track="SAA-C03" data-summary="3 simulacros" class="track-tab px-card-pad py-gutter-2xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-code text-code-sm transition-colors duration-state-change ease-state-change hover:text-dark-on-surface shrink-0">
+              <span data-design-text-token="code-sm">SAA-C03</span>
+            </button>
+            <button role="tab" id="tab-dva" aria-selected="false" aria-controls="panel-dva" tabindex="-1" data-track="DVA-C02" data-summary="2 simulacros" class="track-tab px-card-pad py-gutter-2xs rounded-sm bg-dark-surface-container text-dark-on-surface-variant border border-dark-outline-variant font-code text-code-sm transition-colors duration-state-change ease-state-change hover:text-dark-on-surface shrink-0">
+              <span data-design-text-token="code-sm">DVA-C02</span>
+            </button>
+          </div>
+
+          <!-- Panel CLF-C02 -->
+          <div role="tabpanel" id="panel-clf" aria-labelledby="tab-clf" tabindex="0" class="track-panel flex flex-col gap-gutter-xs">
+
+            <!-- Exam 1 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <button type="button" class="exam-toggle w-full text-left flex items-center justify-between gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-expanded="false" aria-controls="details-clf-1">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Simulacro 1 · Fundamentos Cloud</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">50 preguntas · 90 min</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-tertiary-container text-dark-on-tertiary-container font-label text-label-md tabular-nums" data-design-text-token="label-md">En curso</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                </div>
+              </button>
+              <div id="details-clf-1" hidden class="exam-details pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Cubre EC2, CloudTrail, responsabilidad compartida, escalado horizontal y facturación consolidada.</p>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" class="flex-1 inline-flex items-center justify-center bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Continuar (32/50)</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center justify-center bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Ver notas</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Exam 2 (Expanded by default to show domain breakdown) -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <button type="button" class="exam-toggle w-full text-left flex items-center justify-between gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-expanded="true" aria-controls="details-clf-2">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Simulacro 2 · Seguridad y Cumplimiento</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">50 preguntas · 90 min</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span class="inline-flex items-center gap-gutter-2xs px-gutter-xs py-gutter-2xs rounded-sm bg-success-container text-on-success-container font-label text-label-md tabular-nums" data-design-text-token="label-md">86%</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant transition-transform duration-state-change rotate-180" aria-hidden="true">expand_more</span>
+                </div>
+              </button>
+              <div id="details-clf-2" class="exam-details pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">IAM, principio de mínimo privilegio, AWS Shield, WAF, KMS y modelo de responsabilidad compartida.</p>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" class="flex-1 inline-flex items-center justify-center bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Repetir simulacro</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center justify-center bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Repasar fallos</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Exam 3 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <button type="button" class="exam-toggle w-full text-left flex items-center justify-between gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-expanded="false" aria-controls="details-clf-3">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Simulacro 3 · Tecnología y Redes</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">50 preguntas · 90 min</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span class="inline-flex items-center gap-gutter-2xs px-gutter-xs py-gutter-2xs rounded-sm bg-success-container text-on-success-container font-label text-label-md tabular-nums" data-design-text-token="label-md">76%</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                </div>
+              </button>
+              <div id="details-clf-3" hidden class="exam-details pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">VPC, Route 53, CloudFront, S3 Glacier, DynamoDB, Aurora y opciones de compra EC2.</p>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" class="flex-1 inline-flex items-center justify-center bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Iniciar simulacro</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center justify-center bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Ver notas</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Exam 4 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <button type="button" class="exam-toggle w-full text-left flex items-center justify-between gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-expanded="false" aria-controls="details-clf-4">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Simulacro 4 · Facturación y Soporte</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">50 preguntas · 90 min</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                </div>
+              </button>
+              <div id="details-clf-4" hidden class="exam-details pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">AWS Budgets, Cost Explorer, Reserved Instances vs Spot, y planes de soporte Enterprise y TAM.</p>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" class="flex-1 inline-flex items-center justify-center bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Iniciar simulacro</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center justify-center bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Ver notas</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Exam 5 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <button type="button" class="exam-toggle w-full text-left flex items-center justify-between gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-expanded="false" aria-controls="details-clf-5">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Simulacro 5 · Examen Final Completo</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 90 min</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+                </div>
+              </button>
+              <div id="details-clf-5" hidden class="exam-details pt-gutter-xs border-t border-dark-outline-variant flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Simulación cronometrada con distribución oficial de los 4 dominios del examen CLF-C02.</p>
+                <div class="flex items-center gap-gutter-xs">
+                  <button type="button" class="flex-1 inline-flex items-center justify-center bg-dark-primary text-dark-on-primary px-gutter-md py-gutter-xs rounded border border-dark-primary font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Iniciar simulacro</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center justify-center bg-dark-surface-container-low text-dark-primary px-card-pad py-gutter-xs rounded border border-dark-outline-variant font-label text-label-lg">
+                    <span data-design-text-token="label-lg">Ver notas</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel SAA-C03 -->
+          <div role="tabpanel" id="panel-saa" aria-labelledby="tab-saa" tabindex="0" hidden class="track-panel flex flex-col gap-gutter-xs">
+            <article class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">SAA-C03 · Arquitecturas Resilientes</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 130 min</p>
+                </div>
+                <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+              </div>
+            </article>
+            <article class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">SAA-C03 · Alto Rendimiento y Redes</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 130 min</p>
+                </div>
+                <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+              </div>
+            </article>
+            <article class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">SAA-C03 · Optimización de Costes</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 130 min</p>
+                </div>
+                <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Panel DVA-C02 -->
+          <div role="tabpanel" id="panel-dva" aria-labelledby="tab-dva" tabindex="0" hidden class="track-panel flex flex-col gap-gutter-xs">
+            <article class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">DVA-C02 · Serverless, Lambda y API GW</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 130 min</p>
+                </div>
+                <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+              </div>
+            </article>
+            <article class="exam-card bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-card-pad flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">DVA-C02 · CI/CD y Seguridad SDK</h3>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="body-sm">65 preguntas · 130 min</p>
+                </div>
+                <span class="px-gutter-xs py-gutter-2xs rounded-sm bg-dark-surface-container-high text-dark-on-surface-variant border border-dark-outline-variant font-label text-label-md" data-design-text-token="label-md">Pendiente</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Study Notes Section -->
+      <section aria-labelledby="notes-heading" class="flex flex-col gap-gutter-xs pb-gutter-md">
+        <h2 id="notes-heading" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Notas de estudio</h2>
+        <div class="bg-dark-surface-container border border-dark-outline-variant rounded-md divide-y divide-dark-outline-variant">
+          <a href="#notas-clf" class="p-card-pad flex items-center justify-between gap-gutter-xs hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-primary shrink-0" aria-hidden="true">menu_book</span>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Guía rápida CLF-C02</p>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Resumen de servicios y conceptos clave</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+          <a href="#notas-otras" class="p-card-pad flex items-center justify-between gap-gutter-xs hover:bg-dark-surface-container-high transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-title-lg text-dark-tertiary shrink-0" aria-hidden="true">folder_open</span>
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Otras certificaciones AWS</p>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Apuntes para SAA-C03 y DVA-C02</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-dark-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Expandable exam details
+      const toggles = document.querySelectorAll('.exam-toggle');
+      toggles.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('aria-controls');
+          const panel = document.getElementById(targetId);
+          if (!panel) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          panel.hidden = isExpanded;
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.classList.toggle('rotate-180', !isExpanded);
+          }
+        });
+      });
+
+      // Certification track tabs
+      const tabs = document.querySelectorAll('.track-tab');
+      const panels = document.querySelectorAll('.track-panel');
+      const summary = document.getElementById('track-summary');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const panelId = tab.getAttribute('aria-controls');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', String(active));
+            t.tabIndex = active ? 0 : -1;
+            t.classList.toggle('bg-dark-primary', active);
+            t.classList.toggle('text-dark-on-primary', active);
+            t.classList.toggle('bg-dark-surface-container', !active);
+            t.classList.toggle('text-dark-on-surface-variant', !active);
+            t.classList.toggle('border', !active);
+            t.classList.toggle('border-dark-outline-variant', !active);
+          });
+          panels.forEach((p) => {
+            p.hidden = p.id !== panelId;
+          });
+          if (summary) {
+            summary.textContent = tab.getAttribute('data-summary') || '';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
